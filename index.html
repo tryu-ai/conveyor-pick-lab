@@ -1,0 +1,127 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#f6f7fa">
+<meta name="color-scheme" content="light">
+<title>Three perfect scores. Who lost 86 cartons? · Before the Pick</title><meta name="description" content="Scrub three synchronized 3D simulations. Each setup transfers every item that reaches the sensor, yet their total deliveries differ.">
+<link rel="canonical" href="https://tryu-ai.github.io/conveyor-pick-lab/">
+<link rel="alternate" hreflang="zh-Hans" href="https://tryu-ai.github.io/conveyor-pick-lab/zh/">
+<link rel="alternate" hreflang="en" href="https://tryu-ai.github.io/conveyor-pick-lab/">
+<meta property="og:title" content="Three perfect scores. Who lost 86 cartons?"><meta property="og:description" content="Scrub three synchronized 3D simulations. Each setup transfers every item that reaches the sensor, yet their total deliveries differ.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://tryu-ai.github.io/conveyor-pick-lab/preview.png">
+<meta property="og:url" content="https://tryu-ai.github.io/conveyor-pick-lab/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="web/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="web/style.css">
+<script defer src="web/poses.js"></script><script defer src="web/draw.js"></script><script defer src="web/metrics.js"></script><script defer src="web/cases.js"></script><script defer src="web/app.js"></script></head>
+<body data-page="base">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap mast"><a class="wordmark" href="index.html"><svg viewBox="0 0 40 40" width="37" height="37" fill="none" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#172643"/><path d="m6 8 16 7h10M6 32l16-7h10" stroke="#71e2c4" stroke-width="3.1" stroke-linejoin="round"/><path d="m11 14 10 3-3 10-10-3z" fill="#ff9a51"/></svg>Before the Pick</a><nav aria-label="Primary"><a class="navitem" href="index.html" aria-current="page">Replay</a><a class="navitem" href="gap/index.html">Set the gap</a>
+<a class="navitem" href="#methods">Data</a><a class="navitem" href="https://github.com/tryu-ai/conveyor-pick-lab">GitHub ↗</a>
+<a id="lang" class="pill" lang="zh-Hans" href="zh/index.html">中文</a></nav></div></header>
+<main class="wrap" id="main">
+<noscript><p class="warn">The results, data and methods are below. Enable JavaScript for interactive replay.</p></noscript>
+<div class="lead">
+<div class="eyebrow"><span class="dot"></span>Conveyor lab 01 <b> / </b> MuJoCo 4.1 <b> / </b> Simulation</div>
+<h1>Three perfect scores. <wbr>Who lost 86 cartons?</h1>
+<p>Each setup gets the same 224 arrivals. Every carton that reaches the sensor in time lands in the tray. Count the rest and the tie disappears.</p>
+</div><section id="player" class="block js" aria-label="Synchronized replay">
+<div class="toolbar">
+<div class="caseinfo"><strong id="caseLabel"> </strong><span id="startLabel"></span></div>
+<div class="segment" id="unit"><button data-unit="all" aria-pressed="true">All arrivals</button><button data-unit="seen" aria-pressed="false">Triggered only</button></div>
+</div>
+<div class="deck" id="deck"><article class="panel" id="p0">
+<div class="phead"><label class="method"><b>A</b><select id="m0" aria-label="Setup A"></select></label>
+<div class="score"><strong id="score0">—</strong><span id="count0"></span></div>
+<span class="meter"><i id="fill0"></i></span></div>
+<div class="monitor"><canvas id="v0" width="480" height="360" aria-label="Replay A" role="img"></canvas>
+<span class="phase" id="phase0"></span>
+<button id="tap0" class="tap" disabled aria-label="Play in sync A"><span aria-hidden="true">▶</span></button></div>
+<div class="readout"><span id="indicator0"></span><span id="finish0"></span></div>
+</article><article class="panel" id="p1">
+<div class="phead"><label class="method"><b>B</b><select id="m1" aria-label="Setup B"></select></label>
+<div class="score"><strong id="score1">—</strong><span id="count1"></span></div>
+<span class="meter"><i id="fill1"></i></span></div>
+<div class="monitor"><canvas id="v1" width="480" height="360" aria-label="Replay B" role="img"></canvas>
+<span class="phase" id="phase1"></span>
+<button id="tap1" class="tap" disabled aria-label="Play in sync B"><span aria-hidden="true">▶</span></button></div>
+<div class="readout"><span id="indicator1"></span><span id="finish1"></span></div>
+</article><article class="panel" id="p2">
+<div class="phead"><label class="method"><b>C</b><select id="m2" aria-label="Setup C"></select></label>
+<div class="score"><strong id="score2">—</strong><span id="count2"></span></div>
+<span class="meter"><i id="fill2"></i></span></div>
+<div class="monitor"><canvas id="v2" width="480" height="360" aria-label="Replay C" role="img"></canvas>
+<span class="phase" id="phase2"></span>
+<button id="tap2" class="tap" disabled aria-label="Play in sync C"><span aria-hidden="true">▶</span></button></div>
+<div class="readout"><span id="indicator2"></span><span id="finish2"></span></div>
+</article></div>
+<div class="transport">
+<button id="play" class="dark">Play</button>
+<output id="time" for="seek">0.00 s</output>
+<input id="seek" type="range" min="0" max="7100" step="1" value="0" aria-label="Shared time in milliseconds">
+<select id="speed" aria-label="Playback speed"><option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+<select id="eye" aria-label="View"><option>3D view</option><option>Top</option><option>Follow</option><option>Infeed</option></select>
+<button id="link">Copy replay</button></div>
+<div id="loading" role="status"></div>
+<p class="fine">Tap a view to play or scrub the clock. Each run freezes at its last frame. The line turns lime at the trigger. Top view hides overhead hardware. The rates refer to the selected batch.</p>
+<div id="picks" class="chips"></div>
+<div id="explain" class="explain" aria-live="polite"></div>
+<div class="fields"><label>Case ID <input type="number" id="which" min="1" max="224" step="1" value="57"></label><label>Change one setting<select id="setting">
+<option value="base">Baseline</option>
+<option value="fine">Half step · 0.5 ms</option>
+<option value="faster">Faster belt · 0.66 m/s</option>
+<option value="rail">More rail friction · 0.48</option>
+<option value="grip">Less pad friction · 0.30</option>
+<option value="noisy">Perturbed pose · ±24 mm / ±8°</option></select></label><button id="prev" aria-label="Previous case">←</button><button id="next" aria-label="Next case">→</button>
+<a class="action" href="gap/index.html">Set your own gap →</a></div>
+<details><summary>Read this case</summary><div id="reading"></div></details>
+</section><section id="matrix" class="block js">
+<div class="eyebrow">Item by item</div>
+<h2>Which cartons did the change help or hurt?</h2>
+<div class="matrix-head"><p id="transition"></p><label>Shape<select id="shape"><option value="0">Small</option><option value="1">Medium</option><option value="2">Long</option><option value="3">Wide</option></select></label></div>
+<div class="mapzone"><div><div id="grid"></div>
+<p class="fine" id="gridcaption"></p></div>
+<div class="legend"><h3>Switch from A to B</h3><div id="totals"></div>
+<p class="fine">Choose a cell to revisit the replay. Counts are for this shape.</p>
+<button id="swap">Swap A and B ⇄</button></div></div></section><section class="block"><div class="eyebrow">Baseline · 0.44 m/s</div>
+<h2>Same gripper, different infeed</h2>
+<p>With open feed, aiming at the center delivered 38 cartons. Adding a 291 mm guide kept all 38 and delivered 168 more. Adding a precise pose reading to that guided setup did not deliver another carton on this grid.</p>
+<div class="scroll" role="region" aria-label="Baseline" tabindex="0"><table><thead><tr><th scope="col">Baseline</th><th scope="col">Trigger</th><th scope="col">No lift</th><th scope="col">Placed if triggered</th><th scope="col">Placed / 224</th><th scope="col">Without wide / 168</th></tr></thead><tbody><tr><th scope="row">Open · center</th><td>224</td><td>186</td><td>17.0%</td><td>38</td><td>36</td></tr><tr><th scope="row">Open · pose</th><td>224</td><td>0</td><td>100.0%</td><td>224</td><td>168</td></tr><tr><th scope="row">218 mm · center</th><td>138</td><td>0</td><td>100.0%</td><td>138</td><td>138</td></tr><tr><th scope="row">218 mm · pose</th><td>138</td><td>0</td><td>100.0%</td><td>138</td><td>138</td></tr><tr><th scope="row">291 mm · center</th><td>206</td><td>0</td><td>100.0%</td><td>206</td><td>158</td></tr><tr><th scope="row">291 mm · pose</th><td>206</td><td>0</td><td>100.0%</td><td>206</td><td>158</td></tr></tbody></table></div>
+<div class="twotext"><div><h3>One carton cannot fit</h3>
+<p>The wide carton is 237 mm across the short side. It cannot pass the 218 mm opening upright. Exclude it from every setup and 30/168 still time out with tight guides, versus 10/168 at 291 mm. A timeout need not be a permanent jam.</p></div>
+<div><h3>What if the rails are rougher?</h3>
+<p>Increasing rail friction from 0.24 to 0.48 gains four and loses eight with the 291 mm center setting, a net loss of four. Halving the step alone adds two. Every baseline failure occurs before or at the lift check.</p></div></div>
+</section><section class="block js" id="cost">
+<div class="eyebrow">Editable scenario</div><h2>How much extra could a change cost?</h2>
+<p>Use the same forecast volume for both options. Switch to your own aggregate counts if available. Use one currency throughout. Starting costs are examples. Inputs stay on this page and are excluded from replay links.</p>
+<div class="segment"><button id="sim" aria-pressed="true">Baseline</button><button id="own" aria-pressed="false">My counts</button></div>
+<div class="estimate"><div class="numbers">
+<div id="fromsim"><div class="numeric two"><label>Current<select id="from"></select></label><label>Proposed<select id="to"></select></label></div>
+<p class="fine">Relative weights. Use 1, 1, 1, 0 to omit wide cartons. Within each shape, keep the 56 baseline starts equally weighted.</p>
+<div class="numeric four"><label>Small<input type="number" id="w0" value="1" min="0" max="100000" step="any"></label><label>Medium<input type="number" id="w1" value="1" min="0" max="100000" step="any"></label><label>Long<input type="number" id="w2" value="1" min="0" max="100000" step="any"></label><label>Wide<input type="number" id="w3" value="1" min="0" max="100000" step="any"></label></div></div>
+<div id="fromown" hidden><fieldset><legend>Current</legend><div class="numeric three"><label>Arrivals<input type="number" id="a0" value="1000" min="0" max="1000000000" step="1"></label><label>Triggered<input type="number" id="a1" value="944" min="0" max="1000000000" step="1"></label><label>Delivered<input type="number" id="a2" value="920" min="0" max="1000000000" step="1"></label></div></fieldset><fieldset><legend>Proposed</legend><div class="numeric three"><label>Arrivals<input type="number" id="b0" value="1000" min="0" max="1000000000" step="1"></label><label>Triggered<input type="number" id="b1" value="962" min="0" max="1000000000" step="1"></label><label>Delivered<input type="number" id="b2" value="951" min="0" max="1000000000" step="1"></label></div></fieldset>
+<p class="fine">Replace the sample counts. Use comparable mixes with one count per assigned item. Arrivals ≥ triggers ≥ deliveries. Count items with no chance to trigger as arrivals.</p></div>
+<div class="numeric two">
+<label>Planned arrivals<input type="number" id="attempts" value="10000" min="0" max="1000000000" step="1"></label>
+<label>Additional fixed cost<input type="number" id="fixed" value="2500" min="0" max="1000000000000" step="any"></label>
+<label>No trigger · loss/item<input type="number" id="early" value="3" min="0" max="1000000" step="any"></label>
+<label>Later failure · loss/item<input type="number" id="late" value="3" min="0" max="1000000" step="any"></label>
+</div>
+<details id="switches"><summary>Include changeover labor and downtime</summary>
+<p class="fine">Same horizon and number of changes. Enter zero for anything already counted, such as labor included in downtime.</p>
+<label>Number of changes<input type="number" id="events" value="0" min="0" max="1000000" step="1"></label>
+<div class="numeric two"><label>Current · min/change<input type="number" id="amin" value="8" min="0" max="10080" step="any"></label><label>Current · workers<input type="number" id="astaff" value="1" min="0" max="500" step="1"></label></div><div class="numeric two"><label>Proposed · min/change<input type="number" id="bmin" value="5" min="0" max="10080" step="any"></label><label>Proposed · workers<input type="number" id="bstaff" value="1" min="0" max="500" step="1"></label></div>
+<div class="numeric two"><label>Hourly labor per person<input type="number" id="price" value="60" min="0" max="1000000" step="any"></label><label>Loss per idle minute<input type="number" id="stop" value="0" min="0" max="1000000" step="any"></label></div>
+</details>
+<div class="fields"><button id="restore">Reset example</button><button id="print">Print scenario</button></div>
+</div>
+<div class="receipt" id="receipt" role="status"></div></div>
+<p class="fine">Net = planned volume × reduction in mean loss per item + changeover savings − additional fixed cost. Unmodeled maintenance, sensing, damage, queues, retries and downtime may change the answer. Different item mixes or shifts can explain differences between totals.</p>
+<div id="printout"></div></section><section id="methods" class="block"><div class="eyebrow">Reproduce</div><h2>What counts as a delivery?</h2>
+<p>One rigid carton at a time. Its center must reach x = 140 mm within nominal travel time plus 0.80 seconds, rounded down to a 4 ms sample. The gripper must lift it at least 120 mm by contact, carry it without a drop, then let go with the carton fully inside the tray and settled at all 26 final checks.</p>
+<p>Center targeting uses speed and passage time. Pose targeting also reads lateral position and yaw once at the trigger, exactly in the baseline. The physics engine resolves contact. Supports, tape, lights and the visible frame are illustrative. Rendering interpolates 50 Hz samples. Scoring uses uncompressed simulation states.</p>
+<details><summary>Limits and assumptions</summary>
+<p>The gripper, controls and scene were tuned on separate commissioning cases. Comparisons reuse starts. Results describe these cases only. They do not estimate line throughput, failure probability or real vision accuracy. No queues, retries, soft bags or site calibration. Fully synthetic, with no hardware connection.</p>
+<p>Checks include normal loads, clearance, contact duration, tray bounds, tilt and velocities. Numerical warnings or more than 6 mm of overlap require review and count as failures. None were flagged.</p></details>
+<h3>Download data <small>CSV</small></h3>
+<div class="downloads"><a href="study/results/base.csv" download>Baseline ↓</a><a href="study/results/fine.csv" download>Half step ↓</a><a href="study/results/faster.csv" download>Faster ↓</a><a href="study/results/rail.csv" download>Rails ↓</a><a href="study/results/grip.csv" download>Grip ↓</a><a href="study/results/noisy.csv" download>Pose error ↓</a><a href="study/results/counts.csv" download>Summary ↓</a><a href="study/results/changes.csv" download>Comparisons ↓</a><a href="study/results/sensitivity.csv" download>Changes ↓</a></div>
+<p class="fine"><a href="https://github.com/tryu-ai/conveyor-pick-lab/blob/main/study/experiment.md">Scoring protocol ↗</a>　<a href="https://github.com/tryu-ai/conveyor-pick-lab/blob/main/study/challenge.md">Challenge rules ↗</a>　<a href="https://github.com/tryu-ai/conveyor-pick-lab">Source and reproduction ↗</a></p></section></main><footer><div class="wrap"><a href="https://github.com/tryu-ai/conveyor-pick-lab">tryu-ai / conveyor-pick-lab ↗</a><span>On device · No trackers</span>
+<a href="#main">Back to top ↑</a></div></footer></body></html>

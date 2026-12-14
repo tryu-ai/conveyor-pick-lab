@@ -1,0 +1,112 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#f6f7fa">
+<meta name="color-scheme" content="light">
+<title>两根导轨，192 箱 · 抓取之前</title><meta name="description" content="选定一个出口宽度，挑战一台只会瞄准中线的夹爪。96 个练习场景，192 个测试场景。">
+<link rel="canonical" href="https://tryu-ai.github.io/conveyor-pick-lab/gap/zh/">
+<link rel="alternate" hreflang="zh-Hans" href="https://tryu-ai.github.io/conveyor-pick-lab/gap/zh/">
+<link rel="alternate" hreflang="en" href="https://tryu-ai.github.io/conveyor-pick-lab/gap/">
+<meta property="og:title" content="两根导轨，192 箱"><meta property="og:description" content="选定一个出口宽度，挑战一台只会瞄准中线的夹爪。96 个练习场景，192 个测试场景。">
+<meta property="og:type" content="website"><meta property="og:image" content="https://tryu-ai.github.io/conveyor-pick-lab/gap/preview-zh.png">
+<meta property="og:url" content="https://tryu-ai.github.io/conveyor-pick-lab/gap/zh/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../web/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../web/style.css">
+<script defer src="../../web/poses.js"></script><script defer src="../../web/draw.js"></script><script defer src="../../web/metrics.js"></script><script defer src="../../web/challenge.js"></script><script defer src="../../web/app.js"></script></head>
+<body data-page="gap">
+<a class="skip" href="#main">跳到正文</a>
+<header><div class="wrap mast"><a class="wordmark" href="../../zh/index.html"><svg viewBox="0 0 40 40" width="37" height="37" fill="none" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#172643"/><path d="m6 8 16 7h10M6 32l16-7h10" stroke="#71e2c4" stroke-width="3.1" stroke-linejoin="round"/><path d="m11 14 10 3-3 10-10-3z" fill="#ff9a51"/></svg>抓取之前</a><nav aria-label="主菜单"><a class="navitem" href="../../zh/index.html">回放</a><a class="navitem" href="../../gap/zh/index.html" aria-current="page">调导轨</a>
+<a class="navitem" href="#methods">数据</a><a class="navitem" href="https://github.com/tryu-ai/conveyor-pick-lab">GitHub ↗</a>
+<a id="lang" class="pill" lang="en" href="../../gap/index.html">English</a></nav></div></header>
+<main class="wrap" id="main">
+<noscript><p class="warn">本页保留结果、原始数据和计算方法。交互回放需要启用 JavaScript。</p></noscript>
+<div class="lead short">
+<div class="eyebrow"><span class="dot"></span>输送带实验 02 <b> / </b> MuJoCo 4.1 <b> / </b> 合成场景</div>
+<h1>两根导轨，192 箱。<wbr>你留多宽？</h1>
+<p>夹爪只瞄中线。收得太窄，箱子过不来。放得太宽，夹爪可能抓空。先看 96 次练习，再决定下一批用哪个宽度。</p></div>
+<section class="workbench block js" aria-label="选择出口净宽">
+<div class="instrument"><div class="blueprint">
+<svg aria-hidden="true" viewBox="0 0 332 144" id="diagram">
+<defs><pattern id="smallGrid" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0V15" stroke="#ffffff" opacity=".12" fill="none"/></pattern></defs>
+<rect width="332" height="144" fill="url(#smallGrid)"/>
+<path d="M4 72H330" stroke="#a5b2c7" stroke-dasharray="6 4"/><g transform="translate(55 66) rotate(23)"><rect x="-19" y="-13" width="38" height="26" rx="2" fill="#ffaa5b"/><path d="M-19 0H19" stroke="#ffe7be" stroke-width="4"/></g>
+<path id="rails" stroke="#62e5c0" stroke-width="5" stroke-linejoin="round" fill="none"/>
+<path id="arrows" stroke="white" stroke-width="1.75" fill="none"/>
+<text id="mark" x="303" y="77" text-anchor="middle" font-family="monospace" fill="white" font-size="16">mm</text>
+</svg></div>
+<div class="tune"><label for="gap">出口净宽 <strong id="width"></strong></label>
+<input type="range" min="0" max="13" value="6" id="gap"><div class="ends"><span>220 mm</span><span>460 mm</span></div>
+<button class="main" id="lock">看新一批成绩 →</button></div></div>
+<div><div class="rowhead"><h2 id="group"></h2><button id="repeat">回练习组</button></div>
+<p id="result" role="status"></p>
+<div id="chart" aria-label="各档出口宽度的送达数量"></div>
+<p class="fine">档位取自 14 种已经实测的宽度，含单列的 291 毫米。图中按档位等距排列。绿色为所选档位。揭晓后点柱子可在 B 栏查看。可重试，分数不上传。</p></div>
+</section><section id="player" class="block js" aria-label="同步回放">
+<div class="toolbar">
+<div class="caseinfo"><strong id="caseLabel"> </strong><span id="startLabel"></span></div>
+<div class="segment" id="unit"><button data-unit="all" aria-pressed="true">全部来料</button><button data-unit="seen" aria-pressed="false">仅看过线</button></div>
+</div>
+<div class="deck" id="deck"><article class="panel" id="p0">
+<div class="phead"><label class="method"><b>A</b><select id="m0" aria-label="方案 A"></select></label>
+<div class="score"><strong id="score0">—</strong><span id="count0"></span></div>
+<span class="meter"><i id="fill0"></i></span></div>
+<div class="monitor"><canvas id="v0" width="480" height="360" aria-label="回放 A" role="img"></canvas>
+<span class="phase" id="phase0"></span>
+<button id="tap0" class="tap" disabled aria-label="同步播放 A"><span aria-hidden="true">▶</span></button></div>
+<div class="readout"><span id="indicator0"></span><span id="finish0"></span></div>
+</article><article class="panel" id="p1">
+<div class="phead"><label class="method"><b>B</b><select id="m1" aria-label="方案 B"></select></label>
+<div class="score"><strong id="score1">—</strong><span id="count1"></span></div>
+<span class="meter"><i id="fill1"></i></span></div>
+<div class="monitor"><canvas id="v1" width="480" height="360" aria-label="回放 B" role="img"></canvas>
+<span class="phase" id="phase1"></span>
+<button id="tap1" class="tap" disabled aria-label="同步播放 B"><span aria-hidden="true">▶</span></button></div>
+<div class="readout"><span id="indicator1"></span><span id="finish1"></span></div>
+</article><article class="panel" id="p2">
+<div class="phead"><label class="method"><b>C</b><select id="m2" aria-label="方案 C"></select></label>
+<div class="score"><strong id="score2">—</strong><span id="count2"></span></div>
+<span class="meter"><i id="fill2"></i></span></div>
+<div class="monitor"><canvas id="v2" width="480" height="360" aria-label="回放 C" role="img"></canvas>
+<span class="phase" id="phase2"></span>
+<button id="tap2" class="tap" disabled aria-label="同步播放 C"><span aria-hidden="true">▶</span></button></div>
+<div class="readout"><span id="indicator2"></span><span id="finish2"></span></div>
+</article></div>
+<div class="transport">
+<button id="play" class="dark">播放</button>
+<output id="time" for="seek">0.00 s</output>
+<input id="seek" type="range" min="0" max="7100" step="1" value="0" aria-label="同步时间轴，毫秒">
+<select id="speed" aria-label="播放速度"><option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+<select id="eye" aria-label="视角"><option>全景</option><option>俯视</option><option>跟箱</option><option>入口</option></select>
+<button id="link">复制回放</button></div>
+<div id="loading" role="status"></div>
+<p class="fine">点任一画面播放，或拖动时间轴。每栏在试验终点定格。白线变黄绿表示按时触发，俯视时隐藏支架和横梁。比例按所选批次计算。</p>
+<div id="picks" class="chips"></div>
+<div id="explain" class="explain" aria-live="polite"></div>
+<div class="fields"><label>场景编号 <input type="number" id="which" min="1" max="224" step="1" value="57"></label><button id="prev" aria-label="上一个场景">←</button><button id="next" aria-label="下一个场景">→</button>
+<a class="action" href="../../zh/index.html">看三组满分 →</a></div>
+<details><summary>查看这一次的记录</summary><div id="reading"></div></details>
+</section><section id="matrix" class="block js">
+<div class="eyebrow">逐箱核对</div>
+<h2>多送到了哪些，又漏了哪些？</h2>
+<div class="matrix-head"><p id="transition"></p><label>箱型<select id="shape"><option value="0">小箱</option><option value="1">中箱</option><option value="2">长箱</option><option value="3">宽箱</option></select></label></div>
+<div class="mapzone"><div><div id="grid"></div>
+<p class="fine" id="gridcaption"></p></div>
+<div class="legend"><h3>从 A 换到 B</h3><div id="totals"></div>
+<p class="fine">选任意格子，回到上面的同步回放。数字按当前箱型统计。</p>
+<button id="swap">对调 A、B ⇄</button></div></div></section><section class="block">
+<div class="eyebrow">对照实验</div>
+<h2>公开答案与反例</h2>
+<details id="answer"><summary>展开后会看到测试组成绩</summary>
+<p>按练习组送达最多、并列取窄的规则，选出 300 毫米。带到新一批，送达 174/192。无导轨瞄中线是 47/192，开放进料加理想位姿是 192/192。三个结果都用同一套夹爪，理想读数只在过线时取一次。</p>
+<div class="scroll" role="region" aria-label="宽度或参考方案" tabindex="0"><table><thead><tr><th scope="col">宽度或参考方案</th><th scope="col">练习送达 / 96</th><th scope="col">测试送达 / 192</th><th scope="col">未过线</th><th scope="col">没抓起</th><th scope="col">切换到 300 后新增</th><th scope="col">切换到 300 后损失</th></tr></thead><tbody><tr><th scope="row">220 mm</th><td>55</td><td>114</td><td>78</td><td>0</td><td>60</td><td>0</td></tr><tr><th scope="row">240 mm</th><td>65</td><td>123</td><td>69</td><td>0</td><td>51</td><td>0</td></tr><tr><th scope="row">260 mm</th><td>75</td><td>148</td><td>44</td><td>0</td><td>26</td><td>0</td></tr><tr><th scope="row">280 mm</th><td>77</td><td>155</td><td>37</td><td>0</td><td>20</td><td>1</td></tr><tr><th scope="row">291 mm</th><td>86</td><td>173</td><td>19</td><td>0</td><td>2</td><td>1</td></tr><tr><th scope="row">300 mm</th><td>87</td><td>174</td><td>18</td><td>0</td><td>0</td><td>0</td></tr><tr><th scope="row">320 mm</th><td>70</td><td>144</td><td>4</td><td>44</td><td>31</td><td>1</td></tr><tr><th scope="row">340 mm</th><td>32</td><td>70</td><td>1</td><td>121</td><td>104</td><td>0</td></tr><tr><th scope="row">360 mm</th><td>27</td><td>56</td><td>0</td><td>136</td><td>118</td><td>0</td></tr><tr><th scope="row">380 mm</th><td>21</td><td>47</td><td>0</td><td>145</td><td>127</td><td>0</td></tr><tr><th scope="row">400 mm</th><td>21</td><td>47</td><td>0</td><td>145</td><td>127</td><td>0</td></tr><tr><th scope="row">420 mm</th><td>21</td><td>47</td><td>0</td><td>145</td><td>127</td><td>0</td></tr><tr><th scope="row">440 mm</th><td>21</td><td>47</td><td>0</td><td>145</td><td>127</td><td>0</td></tr><tr><th scope="row">460 mm</th><td>21</td><td>47</td><td>0</td><td>145</td><td>127</td><td>0</td></tr><tr><th scope="row">无导轨 · 中线</th><td>21</td><td>47</td><td>0</td><td>145</td><td>127</td><td>0</td></tr><tr><th scope="row">无导轨 · 理想读数</th><td>96</td><td>192</td><td>0</td><td>0</td><td>0</td><td>18</td></tr></tbody></table></div>
+<p>从 291 换到 300 毫米，新增第 176、182 箱，丢掉第 179 箱。把步长减到 0.5 毫秒，291 毫米多送到第 176 箱，300 毫米多送到第 179 箱，分别达到 174 和 175 箱。只看 1 箱净差会掩盖边界的不稳定。</p>
+<p>练习组与测试组使用相同的四种箱型，外加新的偏移、角度、带速和三个摩擦参数。公开所有成绩便于复核。玩家可以看到答案，也能重试，个人分数不构成盲测。</p>
+</details></section><section id="methods" class="block"><div class="eyebrow">可复现资料</div><h2>结果是怎么算的？</h2>
+<p>一次放一个刚性纸箱。箱心必须在按带速计算的名义时间加 0.80 秒内越过 x = 140 毫米，期限向下取整到 4 毫秒。夹爪要靠接触把箱子抬离带面至少 120 毫米，转移时不掉落，在托盘内完全松开并通过最后 26 个采样点的检查。</p>
+<p>中线方案只知道带速和过线时刻。位姿方案过线时再读一次横向位置和朝向，基准组读数理想。导轨与箱子真实接触由物理引擎计算，支架、包装胶带、灯和传送带外框用来示意。回放用 50 Hz 轨迹插值，计分用原精度仿真。</p>
+<details><summary>适用范围与不能推出的结论</summary>
+<p>先用独立小样调整过夹爪、控制和场景。每个分组重复使用相同起点。成功率只描述这些场景，不能换算成工厂节拍、故障概率或真实视觉精度。仿真中没有多件堵塞、多次补抓、软包或现场标定。所有结果均来自合成仿真，不连接设备。</p>
+<p>检查包括法向载荷、离带高度、持续接触、边界、倾角和速度。数值异常或接触重叠超过 6 毫米列入复核并计失败。本次没有触发复核项。</p></details>
+<h3>下载数据 <small>CSV</small></h3>
+<div class="downloads"><a href="../../study/results/gap-practice.csv" download>练习 ↓</a><a href="../../study/results/gap-check.csv" download>测试 ↓</a><a href="../../study/results/gap-half.csv" download>半步长 ↓</a><a href="../../study/results/gap-counts.csv" download>按箱型汇总 ↓</a><a href="../../study/results/gap-sensitivity.csv" download>结果变化 ↓</a></div>
+<p class="fine"><a href="https://github.com/tryu-ai/conveyor-pick-lab/blob/main/study/experiment.md">计分规则 ↗</a>　<a href="https://github.com/tryu-ai/conveyor-pick-lab/blob/main/study/challenge.md">挑战规则 ↗</a>　<a href="https://github.com/tryu-ai/conveyor-pick-lab">开源代码与复现 ↗</a></p></section></main><footer><div class="wrap"><a href="https://github.com/tryu-ai/conveyor-pick-lab">tryu-ai / conveyor-pick-lab ↗</a><span>本地计算 · 无跟踪</span>
+<a href="#main">回到顶部 ↑</a></div></footer></body></html>

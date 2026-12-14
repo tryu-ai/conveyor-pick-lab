@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+rerun/
+gaps/
+replayed/
+commissioning/
+case*.xml
+bundled/

@@ -1,0 +1,7 @@
+Before the Pick (2026) · tryu-ai
+
+Original software, synthetic geometry, simulation records, diagrams and text were produced with AI assistance. See LICENSE for the Apache License, Version 2.0. No institutional or manufacturer affiliation, sponsorship or endorsement is implied.
+
+The simulations were calculated using MuJoCo (https://github.com/google-deepmind/mujoco) and NumPy (https://numpy.org/). Dependencies, executables, third-party models, weights, photos and production data are not distributed. The browser uses a custom renderer and recorded poses, not the MuJoCo runtime. No third-party equipment designs or facility logs are used.
+
+External publications and documentation are linked for context in study/intent.md and STUDY.md. The simulation does not reproduce any particular commercial machine.
