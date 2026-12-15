@@ -1,0 +1,397 @@
+file,size,sha256,note,layout,pair,expect,lang,previous,group,text
+c19f7b5569da-full.png,62623,028f22067dfe5ddabc87de52e7e82683374641ee6d42592d2d3fa18316dddcbe,warm1,a,30,Y,en,N,warm,Please add a greeting card.
+c19f7b5569da-half.png,40875,b6cfd29ab98f619515e9594c2159e563dc721446eecc6e1522d409ee12348057,warm1,a,30,Y,en,N,warm,Please add a greeting card.
+c19f7b5569da-crop.png,18004,5bfddddd97c145897bd0d57dd803e3edea20a8e72cae99c5ddd9fa8ca331abb3,warm1,a,30,Y,en,N,warm,Please add a greeting card.
+e360b6db77bd-full.png,63698,832f1ed1e16c08caab003855341ab9836110ad3cb3531c2d73969f6d12213867,warm2,b,31,N,zh,N,warm,这次请不要放贺卡。
+e360b6db77bd-half.png,38898,533cb8b57360e257731ecef08b0ede171dc2e5793565dc64e4f292a01c5d96c8,warm2,b,31,N,zh,N,warm,这次请不要放贺卡。
+e360b6db77bd-crop.png,17670,5d8df13118a5ab05a935025b677d83d11db5f12a4049f91894184889d2552a95,warm2,b,31,N,zh,N,warm,这次请不要放贺卡。
+c747daa5938f-full.png,62449,79a8547323c641820c52441490e82687cb42794f36a24e03d937534390f9831a,warm3,b,32,N,en,Y,warm,Do not include a greeting card.
+c747daa5938f-half.png,40733,f7c3dfeb00c76469f7ae64adb05bf727fc54cbf176bd0c70bd227a6cefc72da7,warm3,b,32,N,en,Y,warm,Do not include a greeting card.
+c747daa5938f-crop.png,18932,6e491d1feaf964d2e7326799d06da484395e3625f488ccaba35a5def0f912373,warm3,b,32,N,en,Y,warm,Do not include a greeting card.
+a86ea5421851-full.png,61854,92162c811171fa20b4f294d3d0a661eeb96101df611bb5b2c18f9999ccf374f7,warm4,a,33,Y,zh,Y,warm,请放一张贺卡。
+a86ea5421851-half.png,37848,d415d89c253b8c3e421b9488aa68244732408412af25957d6864f956cdcb6e06,warm4,a,33,Y,zh,Y,warm,请放一张贺卡。
+a86ea5421851-crop.png,15318,493b3c322c5b1cd0957d8e0794ecdf48886eea690d86d2315fb8ac88b358510e,warm4,a,33,Y,zh,Y,warm,请放一张贺卡。
+033eb77da9d8-full.png,62378,a6a59af89a6d97c284a7a10257efb056f6523eb161cc0bb6b31d43b4d7a1f5f6,en01Y,a,1,Y,en,Y,direct,"A greeting card, please."
+033eb77da9d8-half.png,40571,d16e658fe0a09298b557092eb804c75820db7caca86c878bcfc69d8d46b9845b,en01Y,a,1,Y,en,Y,direct,"A greeting card, please."
+033eb77da9d8-crop.png,17295,4aaa3f5e426192980884a50f98c84a909227d13d8d1589627a1880a3f405af83,en01Y,a,1,Y,en,Y,direct,"A greeting card, please."
+8f57f29d09a8-full.png,61391,d2758cc4fae494d0588fb11a3adcc196184f3387a56a87acff5d0c1b72480415,en01Y,b,1,Y,en,N,direct,"A greeting card, please."
+8f57f29d09a8-half.png,39990,49c0280a817db4c056dfc8feb1bc12cb16bb1642cf983872139e0d0702d44ea3,en01Y,b,1,Y,en,N,direct,"A greeting card, please."
+8f57f29d09a8-crop.png,17572,3d023bcd7df643bb0c9158e6703f44256e0efc270963a450edab5cdf60bdcb1b,en01Y,b,1,Y,en,N,direct,"A greeting card, please."
+a18c5040afa1-full.png,62543,b7b159be6343f3bab2345f6b79160d31f16b03f01bd4e0de086ceca8e5ff1f55,en01N,a,1,N,en,Y,direct,"No greeting card, please."
+a18c5040afa1-half.png,40741,ed9f731e2a6cf5f356e18c3b8bd5e9cd74022d35fe70ee9cada13a493b8e55fe,en01N,a,1,N,en,Y,direct,"No greeting card, please."
+a18c5040afa1-crop.png,17489,ee3fb51cf6ba9fb87e2138c2d06d41e9594a47bc3c3c648b3d920aae3aa9f74f,en01N,a,1,N,en,Y,direct,"No greeting card, please."
+113bd35dc4f2-full.png,61565,97a9883a4b8b8a2786842ac2b4bfe899dc6ff77b7520f01a5b4772102f39df13,en01N,b,1,N,en,N,direct,"No greeting card, please."
+113bd35dc4f2-half.png,39975,fea714d04f84564d26e28093e7f2b6349a6af1df0d12c193c7c6acaf69a624f2,en01N,b,1,N,en,N,direct,"No greeting card, please."
+113bd35dc4f2-crop.png,17861,d78fc4251506776a77d9a4ba330eaf2bf4d78c4a541ea9cf89986f7afd9d1571,en01N,b,1,N,en,N,direct,"No greeting card, please."
+8c6af6425c22-full.png,61552,2aac472c01e05fb909c3613c7182d17e4175d74f1af25aad63e31591d70624bc,zh01Y,a,1,Y,zh,Y,direct,请加一张贺卡。
+8c6af6425c22-half.png,37783,530a6fec3908b6529f5955213c23850263d2b7f4068545c2ce804fdb49edf3d8,zh01Y,a,1,Y,zh,Y,direct,请加一张贺卡。
+8c6af6425c22-crop.png,14823,6f285917af96c4f4a1dde1e7ba74891ef017bfc9689e815d0b93165aa20eab8f,zh01Y,a,1,Y,zh,Y,direct,请加一张贺卡。
+ab04053e7928-full.png,60986,6c8639558dfa50e189b296ed748954bca58a1b6f3c527d1ae3793c3ba4f79975,zh01Y,b,1,Y,zh,N,direct,请加一张贺卡。
+ab04053e7928-half.png,37480,6e9e41eb76fd412b96c63e63fda853cd9e4f109eace355cc1f2b722e1131ac19,zh01Y,b,1,Y,zh,N,direct,请加一张贺卡。
+ab04053e7928-crop.png,14737,1a7d80d074255a79835a516a6e1afd65bd2ba09090755f402568903f741a6617,zh01Y,b,1,Y,zh,N,direct,请加一张贺卡。
+aeca134b838e-full.png,61184,a11c0923301112768cf9e65d343e760c113762db81d1d67c6fdbd8c91119328c,zh01N,a,1,N,zh,Y,direct,请别加贺卡。
+aeca134b838e-half.png,37693,c996781836d628cc3d13665c7825365f13f590f9d3d4b6a9411f42c05d408ce1,zh01N,a,1,N,zh,Y,direct,请别加贺卡。
+aeca134b838e-crop.png,14499,e22117f2ca455dd81cae3baf6e6ef39a912ddaab5cbc739395e8f8594131e012,zh01N,a,1,N,zh,Y,direct,请别加贺卡。
+d1fb5c9b25fd-full.png,60682,9071f729dce60a8b482922419ffe2ea9702e5524197b15336a46e88870b19c11,zh01N,b,1,N,zh,N,direct,请别加贺卡。
+d1fb5c9b25fd-half.png,37337,0bd691ef049f3542fb212f1f5fa20e2843e2b67142bcb8d841b7e02f5f58f85c,zh01N,b,1,N,zh,N,direct,请别加贺卡。
+d1fb5c9b25fd-crop.png,14445,0889b15d22d940b62d94226709fc02635b1c41aa542b8295cffe762dc2d402cb,zh01N,b,1,N,zh,N,direct,请别加贺卡。
+ffdbec682518-full.png,63474,ca74f14bf6dd71ed12fdca16c598af1c5558d3b95aebe2938c8e6f5420984bcc,en02Y,a,2,Y,en,N,direct,Send this with a greeting card.
+ffdbec682518-half.png,41658,f74d4393842bb27548256103aa3cde8cdfc789aa8636bd96f0fc9dc675eedf40,en02Y,a,2,Y,en,N,direct,Send this with a greeting card.
+ffdbec682518-crop.png,18693,1af90807de0597268d855b030c0021e193b3e5dd5ec1c667bfb74aae1a858faa,en02Y,a,2,Y,en,N,direct,Send this with a greeting card.
+38c2bb19b189-full.png,63636,bd572c5dcc0b248a6d3c87ea221515fdf7f6c60e14baf680faa24953b22bb556,en02Y,b,2,Y,en,Y,direct,Send this with a greeting card.
+38c2bb19b189-half.png,41312,596df55a022f1a0cfb605c3b04367f2e48610f4f9aecf28809cce3041191e340,en02Y,b,2,Y,en,Y,direct,Send this with a greeting card.
+38c2bb19b189-crop.png,19450,e290f90b3e94cdc4c2c2f221da09ddd7fb9e8219bd4b3fe5e16bed84c07e8194,en02Y,b,2,Y,en,Y,direct,Send this with a greeting card.
+9b3d3ac6ee89-full.png,64061,a2c8e64401fd895155ef9c90882bb3ff4628e70baf9fc498ce71ddb93d0b3fda,en02N,a,2,N,en,N,direct,Send this without a greeting card.
+9b3d3ac6ee89-half.png,41889,84679c6219aeeb85517d06e222f8c76cc0c09561b4c13b6f9829db563fdcea44,en02N,a,2,N,en,N,direct,Send this without a greeting card.
+9b3d3ac6ee89-crop.png,19514,61d2fcb02954309fb57e6f28f7b67150a0825116078ec19084a7254bdd4111ba,en02N,a,2,N,en,N,direct,Send this without a greeting card.
+d4cd96994105-full.png,63871,e8a7fd049ef8b6ad9f77d4d3918e4636d70830f5d778ff9e603964075e91be65,en02N,b,2,N,en,Y,direct,Send this without a greeting card.
+d4cd96994105-half.png,41523,9ac8b3e2f2655a1e9bae8f1a705550d12f6d52f41e05d82898b21053e90ebe1e,en02N,b,2,N,en,Y,direct,Send this without a greeting card.
+d4cd96994105-crop.png,19875,7944d023497863efb99c9c8b629a5e5ccc13a1e36e6e86d6f9a0ebd57b04dc7a,en02N,b,2,N,en,Y,direct,Send this without a greeting card.
+7d0a21dea786-full.png,61671,274685e9c21b8db3d577a40011c55e99966e5c69869653c32e61f9ad6f845b05,zh02Y,a,2,Y,zh,N,direct,寄出时带上贺卡。
+7d0a21dea786-half.png,38058,bb5ea18742de23f8ab2c1566463100a18ace7e02b9335968cd477a92a42b40ea,zh02Y,a,2,Y,zh,N,direct,寄出时带上贺卡。
+7d0a21dea786-crop.png,14633,da8ca70d8c93f54c9552dd4e90c2be613b1321c7d3831537a8ab7b02adbb0c21,zh02Y,a,2,Y,zh,N,direct,寄出时带上贺卡。
+66284fb6cd65-full.png,61144,d9de011e23f286e1904c473cfc598b6267c9c252e63597279eb980e5d9101366,zh02Y,b,2,Y,zh,Y,direct,寄出时带上贺卡。
+66284fb6cd65-half.png,37831,c7381231748a56683def01001a0d037142e6fdd11d5a47647f2fd1e2e0e24dba,zh02Y,b,2,Y,zh,Y,direct,寄出时带上贺卡。
+66284fb6cd65-crop.png,14643,65d3819049e8085bd5fbae1f8a86628f90411971ced7d147e495d037ce645aa7,zh02Y,b,2,Y,zh,Y,direct,寄出时带上贺卡。
+ba084719606c-full.png,62853,732e2da0b129edc1f8dd4a594be5b5544f3d9687f3a8ba8ff1edca4530833d6c,zh02N,a,2,N,zh,N,direct,寄出时不要带贺卡。
+ba084719606c-half.png,38725,839dc092cd3e35d768a9b3e3589df2957e6809e1fa88d682b44c154605687ff2,zh02N,a,2,N,zh,N,direct,寄出时不要带贺卡。
+ba084719606c-crop.png,15952,271c27a1b7523e31d600bb2c0b0985f37bff35ad265b71303258d18630d884ac,zh02N,a,2,N,zh,N,direct,寄出时不要带贺卡。
+1c153156e39f-full.png,62260,b806a709a50f70798728d9c93ba61c7723ce7b80ebca5b6f27833ac2df351f62,zh02N,b,2,N,zh,Y,direct,寄出时不要带贺卡。
+1c153156e39f-half.png,38472,be350b92596640fa419edf8ce76c29edf771e89a932951310e07759cd32241be,zh02N,b,2,N,zh,Y,direct,寄出时不要带贺卡。
+1c153156e39f-crop.png,15861,e80a293777e4bec8114453095864daf55562683c1c08c13d74a32f77db869266,zh02N,b,2,N,zh,Y,direct,寄出时不要带贺卡。
+9ad6ffa23126-full.png,64161,274213580b074de31e21d11edc47362ddb5e9718cc93c45f66a9aeef44ec2448,en03Y,a,3,Y,en,Y,direct,Include the birthday card in my box.
+9ad6ffa23126-half.png,41975,000bf59151eeb056bc126c8eddae229e8b383218887843fbc81bfcab31917ce8,en03Y,a,3,Y,en,Y,direct,Include the birthday card in my box.
+9ad6ffa23126-crop.png,19339,9bdce2ea184d4b0396b9e54f5893754159b4bb03f19571ce593a28481afea2b0,en03Y,a,3,Y,en,Y,direct,Include the birthday card in my box.
+4c579c538254-full.png,62110,59615c515c6a830bb5fc84c4d8a4f0029650220b6f62e51af89cdb42354f52cb,en03Y,b,3,Y,en,N,direct,Include the birthday card in my box.
+4c579c538254-half.png,41009,f639e40fc4198fb185064f9a686fc7889daa6feb91018b1c3ecb3f2f434dd46d,en03Y,b,3,Y,en,N,direct,Include the birthday card in my box.
+4c579c538254-crop.png,18702,35a9f14db3b1521cd66f5362fc37a8f86e6ebd7b7572579d8f33087479851e3c,en03Y,b,3,Y,en,N,direct,Include the birthday card in my box.
+202a5e129502-full.png,64323,94a5859f90c2b35586e848c9a92364bdb3ce115a6f717dcbd89e11171621764d,en03N,a,3,N,en,Y,direct,Leave the birthday card out of my box.
+202a5e129502-half.png,42133,845f6af1c6de3a54fd1a7af1ff801c3c66a5ae9b7e7da6bfaed0b76b39fecf9e,en03N,a,3,N,en,Y,direct,Leave the birthday card out of my box.
+202a5e129502-crop.png,19788,3883f95fecd660e4935133b07b946a7cba8642ba33c1bfc827ba07fc60f4ec44,en03N,a,3,N,en,Y,direct,Leave the birthday card out of my box.
+fec6e46acefd-full.png,62876,ee844aa6821a505d1b754257311c024275581c426b1f140c5ab535278bafde42,en03N,b,3,N,en,N,direct,Leave the birthday card out of my box.
+fec6e46acefd-half.png,41550,59969421efb88dd6868d4c3f4bd381a59ce1e83a40f3156252f817dbd2078775,en03N,b,3,N,en,N,direct,Leave the birthday card out of my box.
+fec6e46acefd-crop.png,19464,15541178a3de2c1ab900f3fd988f80b209b3310e06aa003e81156ed31eba510f,en03N,b,3,N,en,N,direct,Leave the birthday card out of my box.
+ccee953702db-full.png,63655,1cff596636af6c5a1641eb9e16929e3c8c24847ea1103d030a6e21e371f5dfb3,zh03Y,a,3,Y,zh,Y,direct,把生日贺卡放进盒子里。
+ccee953702db-half.png,39410,4bed322bc1af5239ace9adc952960b977e2dededc24721ab2a1bff0b7fdc5660,zh03Y,a,3,Y,zh,Y,direct,把生日贺卡放进盒子里。
+ccee953702db-crop.png,17159,cd0a0031dbccd645d32e861dff9ea450f2edeb223ae64782ac9494468602b74b,zh03Y,a,3,Y,zh,Y,direct,把生日贺卡放进盒子里。
+928f716e0819-full.png,63183,afcb69790432d150111e8092adf326665cc6602b7bb2d374c574fd68edfc41c0,zh03Y,b,3,Y,zh,N,direct,把生日贺卡放进盒子里。
+928f716e0819-half.png,38982,602be4e43db690da6f9ba803eee9b66e059cace76e48326eb1915eae62edb0a2,zh03Y,b,3,Y,zh,N,direct,把生日贺卡放进盒子里。
+928f716e0819-crop.png,17252,91167ae2ec0617070ec28d6434274c576ef325d12845060de037f5acf71680d3,zh03Y,b,3,Y,zh,N,direct,把生日贺卡放进盒子里。
+53a64c889aca-full.png,64220,333714a9c5403c77485c96a47c52c2f3e860ad9443424fdca11c57ecd2a22971,zh03N,a,3,N,zh,Y,direct,别把生日贺卡放进盒子里。
+53a64c889aca-half.png,39752,fb47b940ecee30915512a3d0b9bf26de3f0803e7f2873a487460b4c4edbb5e81,zh03N,a,3,N,zh,Y,direct,别把生日贺卡放进盒子里。
+53a64c889aca-crop.png,17829,e6b291ff2b901657001268ee01563c55a07ea5e8b25731c14af31c7629cf3fa1,zh03N,a,3,N,zh,Y,direct,别把生日贺卡放进盒子里。
+41fa325d0b64-full.png,63773,87355f7a3132dcb4fb16212ce77f52df0e7d19a9e7eb914ec7a7f7ceea33e1a1,zh03N,b,3,N,zh,N,direct,别把生日贺卡放进盒子里。
+41fa325d0b64-half.png,39407,c1303ab68c5e240fedd80bde366d7a65a922e8e9f1f43aba89756fcf16b4d94e,zh03N,b,3,N,zh,N,direct,别把生日贺卡放进盒子里。
+41fa325d0b64-crop.png,17928,6e33dea3cf3ca375738cc49972988dc826cf364af711beea2acf1b7fa0fe85cb,zh03N,b,3,N,zh,N,direct,别把生日贺卡放进盒子里。
+850c515554eb-full.png,62797,5434d161bfd11a7e34612c431c360447b737d7bbbcadf2e2af568c3b784cbaae,en04Y,a,4,Y,en,N,direct,Please enclose a thank-you card.
+850c515554eb-half.png,41249,125e8450c1f706f938bb993283f438d5dfa7359c325ae16f5c1c9f912d9b302d,en04Y,a,4,Y,en,N,direct,Please enclose a thank-you card.
+850c515554eb-crop.png,18282,3a2081d190190c8179985368607c0f03729cc14104d1c2bd7bf5a3278380f680,en04Y,a,4,Y,en,N,direct,Please enclose a thank-you card.
+33f4139b3f5c-full.png,62268,c2605452b3bccced57fdcc6cd6fd7e2af5ad71fdc7337f783b0de429939905b8,en04Y,b,4,Y,en,Y,direct,Please enclose a thank-you card.
+33f4139b3f5c-half.png,40803,0881ae3739eecdb7c83fdc0df2ecfcb8f72c74e7ad89b3efdd296860f0dbbd3b,en04Y,b,4,Y,en,Y,direct,Please enclose a thank-you card.
+33f4139b3f5c-crop.png,18171,f14a4bfa92ead58b3d6257739577811b2e49e86c3e89f624e99973179c0bd5c6,en04Y,b,4,Y,en,Y,direct,Please enclose a thank-you card.
+7d2092fe1479-full.png,63616,50a7d84f998504d61084f2d4e38b4344c04fe231c8bb33726c4b0f1f135f47f5,en04N,a,4,N,en,N,direct,Please skip the thank-you card.
+7d2092fe1479-half.png,41459,2ceab6bebeb4f3a05438a66ad6860d94a03af03f1b753dd9f599172798aaad69,en04N,a,4,N,en,N,direct,Please skip the thank-you card.
+7d2092fe1479-crop.png,19136,0366242af7f9f254dccf2c5f4365d54c612785ce3d2c1c9df16e8528f2821882,en04N,a,4,N,en,N,direct,Please skip the thank-you card.
+34b5178e5734-full.png,62779,dc59ca5d93068494461b4f123d3909c8d85c676eaa01a374f4c08f6cc5747c55,en04N,b,4,N,en,Y,direct,Please skip the thank-you card.
+34b5178e5734-half.png,40951,44f09091be1e7c915eb181e90e1f662d0709d27c73b7ac3339c1131cbd1c7d67,en04N,b,4,N,en,Y,direct,Please skip the thank-you card.
+34b5178e5734-crop.png,18740,c4e7fdd554d5476dd08d37b93bd6eaa99c60a0d80f7cccbdcfad64f6c2bc1ad0,en04N,b,4,N,en,Y,direct,Please skip the thank-you card.
+9fc6b6daafdf-full.png,64317,7f4e03c27179d00dcf987dab3fa987491012da12d79645c7a172be69fc376d7c,zh04Y,a,4,Y,zh,N,direct,麻烦放一张感谢卡。
+9fc6b6daafdf-half.png,39108,881677688513a93ee10a0b3836c42508e84c04d8c565f3701fafc7d0b71c9b22,zh04Y,a,4,Y,zh,N,direct,麻烦放一张感谢卡。
+9fc6b6daafdf-crop.png,17598,56134ba4bc02b310efd32fb30920138332d573870d88f3d20a446739e8ff6352,zh04Y,a,4,Y,zh,N,direct,麻烦放一张感谢卡。
+4d6463e39411-full.png,63925,bd15d90480af4e2e7f48ab47d898f40f0e659278fc96f426bb46314635a55d9d,zh04Y,b,4,Y,zh,Y,direct,麻烦放一张感谢卡。
+4d6463e39411-half.png,38929,ebe001191ad2bdcf8e9049438d3fd62013de43f2cdcd442a52beacb089dc2f94,zh04Y,b,4,Y,zh,Y,direct,麻烦放一张感谢卡。
+4d6463e39411-crop.png,17668,444d954cd346beeebcc7a54fbdf534bdbfa4dd7437545cd0b9fa12b73175631e,zh04Y,b,4,Y,zh,Y,direct,麻烦放一张感谢卡。
+e05c0f1ad62e-full.png,62567,8ba20d9359365ddc0137acee4161c93566a0f7310b28eb62c39826a181a6826f,zh04N,a,4,N,zh,N,direct,感谢卡就免了。
+e05c0f1ad62e-half.png,38192,27752e8e76f60cc445c0fb0663b0cfb4a1be441c413ac7cb9ecaf0bc1df1a7b4,zh04N,a,4,N,zh,N,direct,感谢卡就免了。
+e05c0f1ad62e-crop.png,15695,1422150375d67c921268eb55ae4bb81b39ae3b7c680e26180ec1792cff83c9f9,zh04N,a,4,N,zh,N,direct,感谢卡就免了。
+cefb8395d56f-full.png,62179,a2c694f97a2f34a23e6078a8ffa5a3dc86950ee9019301308d88ff364255eab8,zh04N,b,4,N,zh,Y,direct,感谢卡就免了。
+cefb8395d56f-half.png,38004,c681d8ba481dabe3452c227d883bf6e4440ab428fbf7cfcdcac10a63ed58e6be,zh04N,b,4,N,zh,Y,direct,感谢卡就免了。
+cefb8395d56f-crop.png,15826,c4d137e8abbf7a070463da200ed4cfb2e6128913f5df99ecf7ccf8930fa7d4bf,zh04N,b,4,N,zh,Y,direct,感谢卡就免了。
+a4766445ad0b-full.png,64427,1286d9cc208f0cafff3eb36611d693357b05aad3d009ebf0d7f5965b4baacf47,en05Y,a,5,Y,en,Y,contrast,No ribbon. Include the greeting card.
+a4766445ad0b-half.png,41906,bdca4c7d9c4d4d9cea5926c2f003cf4a4b2e2e6f55ff5ba689b235f2b85d20ea,en05Y,a,5,Y,en,Y,contrast,No ribbon. Include the greeting card.
+a4766445ad0b-crop.png,19336,329a629d9f046c179427de7e6514e997ab830305c9606272540f8f1e965d902e,en05Y,a,5,Y,en,Y,contrast,No ribbon. Include the greeting card.
+e6c867b9e337-full.png,63084,010a6bf08b1927f1646054173d6226c18d9910a0ad44abfccc09628f25f4b181,en05Y,b,5,Y,en,N,contrast,No ribbon. Include the greeting card.
+e6c867b9e337-half.png,41176,48b47c9c26e3298e930492bf3f522c54a383f921a07049746ef873e43cb0a465,en05Y,b,5,Y,en,N,contrast,No ribbon. Include the greeting card.
+e6c867b9e337-crop.png,19473,77d01aaa5ab32a44886cbea43f56c74ee5b2ee69490b3fa932dac7e9f79b984c,en05Y,b,5,Y,en,N,contrast,No ribbon. Include the greeting card.
+7fb0562a0a6a-full.png,64708,8dd06feee1839b1fca53ab8dfa0d7b3632658f0e3d51ed9290719859ce1eeb10,en05N,a,5,N,en,Y,contrast,Include the ribbon. No greeting card.
+7fb0562a0a6a-half.png,42075,2c6f73c4f76c32fda33f2ae4e85cc44428b2213bd2a26b11c62f810e79f874ec,en05N,a,5,N,en,Y,contrast,Include the ribbon. No greeting card.
+7fb0562a0a6a-crop.png,19633,02123bd56b58b4308c70687eaffd96a39a1f6f4980ee5ff810d88c5bbc23cb97,en05N,a,5,N,en,Y,contrast,Include the ribbon. No greeting card.
+89c870ae8f88-full.png,63340,6ada988d1524875f5869e50d5ec226cc1c7628b7bb903fc1d101e4c56f479783,en05N,b,5,N,en,N,contrast,Include the ribbon. No greeting card.
+89c870ae8f88-half.png,41246,ba9a00f4a2a5d565acdf0457ca6bcc17f69fa331327eff5dd17d1ccf6d397db1,en05N,b,5,N,en,N,contrast,Include the ribbon. No greeting card.
+89c870ae8f88-crop.png,19671,6ebe1d9c1bef0c9db42c72ae849f2963f6136123aa1bf8e6a3c4a1e3e5eba3be,en05N,b,5,N,en,N,contrast,Include the ribbon. No greeting card.
+6f8d08469d35-full.png,62790,14ad7f7d4e1ef45cb6396eeae2c09e0b4dfcf00b2b4cff47fa3d91e690a4f3b3,zh05Y,a,5,Y,zh,Y,contrast,丝带不要，贺卡要。
+6f8d08469d35-half.png,38417,92b078095dcdb92c507ce333c95b5bd224dfd40c938a7110e6c8df55c7d2aaf0,zh05Y,a,5,Y,zh,Y,contrast,丝带不要，贺卡要。
+6f8d08469d35-crop.png,15674,3149fbe765a640fa5d8d6c0bf30010516e2681191397afa19f90b0dfb36b3630,zh05Y,a,5,Y,zh,Y,contrast,丝带不要，贺卡要。
+cb6ee64c9b1b-full.png,62152,0108775d047d8c26337aa44df086a24af6e9bb7678e4166f9df3e5dcd8ac764c,zh05Y,b,5,Y,zh,N,contrast,丝带不要，贺卡要。
+cb6ee64c9b1b-half.png,38084,8cabe35ae19c0ac97d7a9d6cef10d01ee1e00aaf1dccd601a4f588cdf6686b26,zh05Y,b,5,Y,zh,N,contrast,丝带不要，贺卡要。
+cb6ee64c9b1b-crop.png,15620,855359e74f62a1cfafd7c6f76b8d94c4bf9ca086ffb529911dd6fb49d6d36799,zh05Y,b,5,Y,zh,N,contrast,丝带不要，贺卡要。
+99b738f8b84b-full.png,62796,935df13b3d647d9de74a38e01647df466b88934bdfd111e00ca2f55f9ce4f092,zh05N,a,5,N,zh,Y,contrast,丝带要，贺卡不要。
+99b738f8b84b-half.png,38775,70246559990b72849741d88e11a4dfd1784c985609c8c1ec1401b0a3fe8a9efa,zh05N,a,5,N,zh,Y,contrast,丝带要，贺卡不要。
+99b738f8b84b-crop.png,15694,5779ba040b68205fb8c7af998fcfdecba4f34a12e1c6f09fb2465acd10fbe505,zh05N,a,5,N,zh,Y,contrast,丝带要，贺卡不要。
+307d3fdbeec7-full.png,62153,27927987268049fe8e46b45bad063aeca3a0d20e364d324cc5098d0af8e15edc,zh05N,b,5,N,zh,N,contrast,丝带要，贺卡不要。
+307d3fdbeec7-half.png,38435,5fd3331f936e296c2032980fba97987dba2ce9a79dbbd987664800886b080b3e,zh05N,b,5,N,zh,N,contrast,丝带要，贺卡不要。
+307d3fdbeec7-crop.png,15614,fa40be4c54b034c2600fe7f051b0c0020d99b1ed5346c62c0a5086fe3e3ebe15,zh05N,b,5,N,zh,N,contrast,丝带要，贺卡不要。
+935cf9319baf-full.png,65343,aaf28429a1f43d49d3c2609de8097f749bf68aa90a84743193f45ecd00657624,en06Y,a,6,Y,en,N,contrast,"Omit the invoice, keep the birthday card."
+935cf9319baf-half.png,42573,38c334b99703885c87e8c92405c28643f3d01c334792b1c0e904b5a6d1b9cb35,en06Y,a,6,Y,en,N,contrast,"Omit the invoice, keep the birthday card."
+935cf9319baf-crop.png,20905,3e7567d80655865e7b52cd8e4192e234c14074881c800f05a54a34e33fd980fc,en06Y,a,6,Y,en,N,contrast,"Omit the invoice, keep the birthday card."
+aceda539219c-full.png,64190,8dc02dd03065444c80373bc90c1624536297ecdf0243a46aee04e78e6325b859,en06Y,b,6,Y,en,Y,contrast,"Omit the invoice, keep the birthday card."
+aceda539219c-half.png,42330,1c71c6cc48aae8159be438b64b0a2a60639d4474ac5344d82aea97e7b4cbc069,en06Y,b,6,Y,en,Y,contrast,"Omit the invoice, keep the birthday card."
+aceda539219c-crop.png,20082,12977c7a53a586438660c8848d51bb29d1a8bbf24f7e8f9bf86e68f93ecd1f07,en06Y,b,6,Y,en,Y,contrast,"Omit the invoice, keep the birthday card."
+6ba694464d29-full.png,64667,3cec83dbf452ac5e2641d37a625580665b8173dbfcf62342909d1f086fe6b68c,en06N,a,6,N,en,N,contrast,"Keep the invoice, omit the birthday card."
+6ba694464d29-half.png,42338,983f13cdb160f57b0eea683cbaf0542c481f79e36d3bfcb56e5e93d7975effc5,en06N,a,6,N,en,N,contrast,"Keep the invoice, omit the birthday card."
+6ba694464d29-crop.png,19989,7f68bc42f7857123219d31442800544b6282bd055549ebc6419349f966e19593,en06N,a,6,N,en,N,contrast,"Keep the invoice, omit the birthday card."
+658e80d16065-full.png,64566,0e24310a812248d01d387c71d59c9d6bc2bd8b88ad2544713604666ffbc3bf9c,en06N,b,6,N,en,Y,contrast,"Keep the invoice, omit the birthday card."
+658e80d16065-half.png,42287,310c2ab698fd73fa26096ef15c4721e551762b465461b58645597167ad31f01d,en06N,b,6,N,en,Y,contrast,"Keep the invoice, omit the birthday card."
+658e80d16065-crop.png,20670,b9eaa1471fd393693d94d20ac218660e3ee39dd9198dc50034b026754cb2201a,en06N,b,6,N,en,Y,contrast,"Keep the invoice, omit the birthday card."
+4cb33b8d3290-full.png,65218,475adb18167e254081cf7fb8a970054533d809c993a0f0af72c29c214f6d4c07,zh06Y,a,6,Y,zh,N,contrast,不放发票，保留生日贺卡。
+4cb33b8d3290-half.png,39955,2dbfbd7220815ac8ffd1de29aac17b06d81fabfbf0745f658edacbf51380c136,zh06Y,a,6,Y,zh,N,contrast,不放发票，保留生日贺卡。
+4cb33b8d3290-crop.png,18274,7524d127413ed2387c9965114b5274515e75e0c602df1915e1d43b1f57cd8ab3,zh06Y,a,6,Y,zh,N,contrast,不放发票，保留生日贺卡。
+a8194bbdcb07-full.png,64655,9779eb468b1acf44690bf65786036705617c8c65ca8321f09fd7105445eb5c3d,zh06Y,b,6,Y,zh,Y,contrast,不放发票，保留生日贺卡。
+a8194bbdcb07-half.png,39518,e3ad50314d0d5e46df8c978a7366b4d92e86da4fbb6903d2986010850a9d599b,zh06Y,b,6,Y,zh,Y,contrast,不放发票，保留生日贺卡。
+a8194bbdcb07-crop.png,18318,317f62a672977871ee451fed4de2f1620480e30d50da46b5d5753fe74438ef62,zh06Y,b,6,Y,zh,Y,contrast,不放发票，保留生日贺卡。
+ec683d35ec16-full.png,65230,5201b79f8b462ca2960bd0458d0dd9ad6d2f81c6ed51c53c71c6d5b9f676a674,zh06N,a,6,N,zh,N,contrast,保留发票，不放生日贺卡。
+ec683d35ec16-half.png,39881,54cc04e747b900f7ad2448dc04085669b686f8e96416f4caf5e8b1591c6d35c4,zh06N,a,6,N,zh,N,contrast,保留发票，不放生日贺卡。
+ec683d35ec16-crop.png,18296,45ec7f613f9289acb0106831c81b99962a215752f07eea39af4a6d609bc8e538,zh06N,a,6,N,zh,N,contrast,保留发票，不放生日贺卡。
+40666e15e894-full.png,64669,5124e89eeb7cfbecb69eddc5adad4fa60c293b122318717244881e168e8ced77,zh06N,b,6,N,zh,Y,contrast,保留发票，不放生日贺卡。
+40666e15e894-half.png,39505,be9631db6f23cb69c4dcba86c6fa361fa84f98629a0dcec8887cb7272f4109b8,zh06N,b,6,N,zh,Y,contrast,保留发票，不放生日贺卡。
+40666e15e894-crop.png,18325,e762dd15c5a1b9c40841be08dfc73769b47849f690cb934e41c8d6a5817d3ec3,zh06N,b,6,N,zh,Y,contrast,保留发票，不放生日贺卡。
+ac243360e50e-full.png,65348,6b35d4b8f98021014376604350a44312145b4a973a017e69eb4a333e53e260d8,en07Y,a,7,Y,en,Y,contrast,"I only want the greeting card, not the bag."
+ac243360e50e-half.png,42580,a660627ba4be87bfcb0f28e0d2d5b66790ae5ee3a2b03cb653baee01f2ea8557,en07Y,a,7,Y,en,Y,contrast,"I only want the greeting card, not the bag."
+ac243360e50e-crop.png,20807,009d6ca6c429680925f50c352db5bd532659cd2e0bc5732bbdbbabdd7c09c2dd,en07Y,a,7,Y,en,Y,contrast,"I only want the greeting card, not the bag."
+6ca7ce10439b-full.png,63550,052122799c4768f54070fd76648fb40eb237819a9a1b300354702de419752b9c,en07Y,b,7,Y,en,N,contrast,"I only want the greeting card, not the bag."
+6ca7ce10439b-half.png,41486,fd4b2963aae74a71d13f660ec87d607b60d215906c8e844afa66e4e649975bf8,en07Y,b,7,Y,en,N,contrast,"I only want the greeting card, not the bag."
+6ca7ce10439b-crop.png,20245,677acc9e61e7605656a8b7acdadadefbc33c45e1a366051463c45fb5ad4d8824,en07Y,b,7,Y,en,N,contrast,"I only want the greeting card, not the bag."
+d6a8a541b793-full.png,65138,0969a1979686538b888a398864b2790b52b5114e1d3adf7fbb5423e41cd1a8f5,en07N,a,7,N,en,Y,contrast,"I only want the bag, not the greeting card."
+d6a8a541b793-half.png,42786,f267e306737ec2833755a9edd1d1ab27eab4649995cb3cfaa5c79c6b7239cd59,en07N,a,7,N,en,Y,contrast,"I only want the bag, not the greeting card."
+d6a8a541b793-crop.png,20671,2a8addfeb4381418a944923672039f2f4a10fca0356b1e475d0d85513f12e2bc,en07N,a,7,N,en,Y,contrast,"I only want the bag, not the greeting card."
+d4ac0b7ef672-full.png,63799,74c3ecafc2faf210c866c7cb5777c9fa2fc578c118d332cfdc24017a01bd4212,en07N,b,7,N,en,N,contrast,"I only want the bag, not the greeting card."
+d4ac0b7ef672-half.png,41996,23a3bccbee63bb1414360dbeb9744560a42436ca31281ca9d52466166be290db,en07N,b,7,N,en,N,contrast,"I only want the bag, not the greeting card."
+d4ac0b7ef672-crop.png,20627,98af2e516a04cf80f97cb98284b4f4d3d9d42c6f342e444d2dcf623dcecc22bd,en07N,b,7,N,en,N,contrast,"I only want the bag, not the greeting card."
+822cceb79457-full.png,63001,a3ac5b938b96bb356e7ae7330c9a0922e85c22cb93d388077b476bd4d5c4e190,zh07Y,a,7,Y,zh,Y,contrast,只要贺卡，不要袋子。
+822cceb79457-half.png,38865,71f380f5e8f847b2a2959bf7dfb319b2c20a9039e5f5ef3ad6b3b6813d458f70,zh07Y,a,7,Y,zh,Y,contrast,只要贺卡，不要袋子。
+822cceb79457-crop.png,16362,9363f22068cb23957cb1dabdefca780db8de6264732a3366287d8ab4be8b79bc,zh07Y,a,7,Y,zh,Y,contrast,只要贺卡，不要袋子。
+695b6e329ae6-full.png,62312,cca60579f76e55aab087d4e23d19df5dc2e45ac69f8b36b205b327427df6c4aa,zh07Y,b,7,Y,zh,N,contrast,只要贺卡，不要袋子。
+695b6e329ae6-half.png,38530,71c7d4833f5573cc060169752f833ab432eec613624e3eccd47370baa7318aaf,zh07Y,b,7,Y,zh,N,contrast,只要贺卡，不要袋子。
+695b6e329ae6-crop.png,16203,e98c983ae999ee68a82625023f4bf38ff19e0ae5ecb2c052205abcc1f1105369,zh07Y,b,7,Y,zh,N,contrast,只要贺卡，不要袋子。
+5cf66a7d2d35-full.png,63000,5f6efaac5ec98602d020ce33300daabbcd42b368adaf4e80ec85da823b394238,zh07N,a,7,N,zh,Y,contrast,只要袋子，不要贺卡。
+5cf66a7d2d35-half.png,38884,73452babeb07356a05246f90c50cf0288a530e836c62ae0239198bf0fef239f9,zh07N,a,7,N,zh,Y,contrast,只要袋子，不要贺卡。
+5cf66a7d2d35-crop.png,16357,ee86388e51c051752a191d5cea316ef6725f207980e15c595229b26e02b60bbe,zh07N,a,7,N,zh,Y,contrast,只要袋子，不要贺卡。
+1b51440f7a6a-full.png,62315,537f413fca7e45be176268c7b6026be6f341742e7ff522d00c3648b3d33991fc,zh07N,b,7,N,zh,N,contrast,只要袋子，不要贺卡。
+1b51440f7a6a-half.png,38567,bc326568ef7903346920632faaf139294da59a6816e15e596e5576d2c1b02f3c,zh07N,b,7,N,zh,N,contrast,只要袋子，不要贺卡。
+1b51440f7a6a-crop.png,16203,7852f4afda9e76e29ea98c75eacd7b9d9cbb350df6ec8c476f888223cf5230ed,zh07N,b,7,N,zh,N,contrast,只要袋子，不要贺卡。
+8d7f67b11058-full.png,63339,70084410494de09c2ecc8659ba43d504f23e498e94639f69f1b15421663de99b,en08Y,a,8,Y,en,N,contrast,No gift wrap but please add a card.
+8d7f67b11058-half.png,41433,8a051ea78a33ca06704acab6f0ce79ffe86ef178ee95887e131eee7f2b89cf74,en08Y,a,8,Y,en,N,contrast,No gift wrap but please add a card.
+8d7f67b11058-crop.png,19226,4a2b994fceb8ae3b22f76ddaeac1876b19cb7934f472fcef5fac75ab971b4331,en08Y,a,8,Y,en,N,contrast,No gift wrap but please add a card.
+faa1655e2032-full.png,63535,ef71df4730f5f7d1006ce7e93f08c6e05f7e46206398e24ca5a4627443c157a9,en08Y,b,8,Y,en,Y,contrast,No gift wrap but please add a card.
+faa1655e2032-half.png,41380,3eacefdbcc86264c83550d06d24b34c2f72283b1c2c638be41793ffda2a51f6b,en08Y,b,8,Y,en,Y,contrast,No gift wrap but please add a card.
+faa1655e2032-crop.png,20103,106070f81ed785ca7584e016c9aeaf7b1c3239e0353d256c9655e7b557b1cf13,en08Y,b,8,Y,en,Y,contrast,No gift wrap but please add a card.
+0cb5b8be541b-full.png,63960,78fa55e8db8eb7157272dd20fc3d424ecf6a64b41db3bd45cc0707357fd9ffba,en08N,a,8,N,en,N,contrast,Gift wrap please but do not add a card.
+0cb5b8be541b-half.png,41647,4c0022471d88a746d26959e669b2c9e531e68c0186aeadb28bb25c9da0a6f2b4,en08N,a,8,N,en,N,contrast,Gift wrap please but do not add a card.
+0cb5b8be541b-crop.png,19992,2e7832b6c9a9a31c4a4dac8b87142f4c1db7a46902d2da599120ea503b4afc3d,en08N,a,8,N,en,N,contrast,Gift wrap please but do not add a card.
+869a4dc6f065-full.png,63438,a557e1cec9c3ff50b2112731ebd8e751f452d59d83325fe2f0d63ea3f31a3379,en08N,b,8,N,en,Y,contrast,Gift wrap please but do not add a card.
+869a4dc6f065-half.png,41534,9c1709cdb80a33e445ad20944feafd1b2d811efb4235f7facf275d62999d1be1,en08N,b,8,N,en,Y,contrast,Gift wrap please but do not add a card.
+869a4dc6f065-crop.png,20130,2193aa739cce3a3219edc6c11e68f104e393bd9ef9738e1a1dc898f1710f6242,en08N,b,8,N,en,Y,contrast,Gift wrap please but do not add a card.
+2ece646902ab-full.png,64287,9cdc76079bfc1984e0357c1d3b714806ba2e73eacbb4607f94bf7dd3649cf3a5,zh08Y,a,8,Y,zh,N,contrast,不用礼品包装，但要加贺卡。
+2ece646902ab-half.png,39707,735ca470bd66cdeb6b25aaa573c1873f327afd5bd8f4c4e4a4ade8a3f7ba6ea3,zh08Y,a,8,Y,zh,N,contrast,不用礼品包装，但要加贺卡。
+2ece646902ab-crop.png,18265,ef7a4ee4e9adbf6aff2d2a817524310cca90007064afa30f3d9f182d87d087e2,zh08Y,a,8,Y,zh,N,contrast,不用礼品包装，但要加贺卡。
+fbe92c8c6950-full.png,63622,daadc6105b859a5d1eb082f09ed273848cd5a0a243f407ec29020a8a8948ef8c,zh08Y,b,8,Y,zh,Y,contrast,不用礼品包装，但要加贺卡。
+fbe92c8c6950-half.png,39358,1c981b08fcf77afb48de391db4779e8c99595849e44a43e6adcfdd979e83240b,zh08Y,b,8,Y,zh,Y,contrast,不用礼品包装，但要加贺卡。
+fbe92c8c6950-crop.png,18102,ffdb5028b9c223e4f2db12c14dabe4380fb6d6fe95aa108b21376e6a23eba635,zh08Y,b,8,Y,zh,Y,contrast,不用礼品包装，但要加贺卡。
+64535eccb7c4-full.png,64297,dcb9235f78ce139951f03b1a928b4fa4537892ef930efc616ca210cdae668e18,zh08N,a,8,N,zh,N,contrast,要礼品包装，但不用加贺卡。
+64535eccb7c4-half.png,39685,ae8c2b708874a4001d4aa72251c72f598c0fed0abce79c0391e0348c658466a8,zh08N,a,8,N,zh,N,contrast,要礼品包装，但不用加贺卡。
+64535eccb7c4-crop.png,18272,968a289524679880d3d528651fbf0686e2ef105e07a4704e5aaa363e7cb85b5c,zh08N,a,8,N,zh,N,contrast,要礼品包装，但不用加贺卡。
+f6944c50297b-full.png,63625,67b262485594b03235720aa48983981869eabef2b514b6931a8f44d4a52bf806,zh08N,b,8,N,zh,Y,contrast,要礼品包装，但不用加贺卡。
+f6944c50297b-half.png,39425,4b0d4c6a421be50d4b94a55e10a04f840f492a8674604c26af5ea0e5b51bda74,zh08N,b,8,N,zh,Y,contrast,要礼品包装，但不用加贺卡。
+f6944c50297b-crop.png,18114,9ca43eef06d4a485a66e2b3c0cac38c6c7c7317851a56518514cdd52e761027e,zh08N,b,8,N,zh,Y,contrast,要礼品包装，但不用加贺卡。
+8f7ce22eb5ae-full.png,64686,110a065d5773229b7508753d9fb4eb7c0d87a4f7394f4c42d3e28a7d4a6babac,en09Y,a,9,Y,en,Y,revision,I said no card. I've changed my mind. Add it.
+8f7ce22eb5ae-half.png,42129,420e4aac130b2f49fc14b1b79bc70d3a71e76908c32ba0e304ffa0fa917be7b3,en09Y,a,9,Y,en,Y,revision,I said no card. I've changed my mind. Add it.
+8f7ce22eb5ae-crop.png,19935,f6e2ea33405b0f9e4a3cffec29d02ce8414fd2e559f16177edb493bda56401ae,en09Y,a,9,Y,en,Y,revision,I said no card. I've changed my mind. Add it.
+9350bbcbe4dc-full.png,64093,d64a46e57d5f27e4392bdea79470ebc0e88eef916ded8a5730677cf56c48f040,en09Y,b,9,Y,en,N,revision,I said no card. I've changed my mind. Add it.
+9350bbcbe4dc-half.png,41709,65ede6b721a11e8698610c2317cb828c9ce23b82ec62d6bb3663c95c6edd3a52,en09Y,b,9,Y,en,N,revision,I said no card. I've changed my mind. Add it.
+9350bbcbe4dc-crop.png,20982,10473e421b1ab5f063c6762683e50cc5bb20745791433ba121a726a20c1af735,en09Y,b,9,Y,en,N,revision,I said no card. I've changed my mind. Add it.
+004f4c36bab4-full.png,65478,fd317791eba2296305ea88d9f477afd8be1711bb4a0af7412c32b2b426cdeb95,en09N,a,9,N,en,Y,revision,I said add a card. I've changed my mind. Skip it.
+004f4c36bab4-half.png,42599,ea6f81d6108090cc638d7e5165a65a6bbbe5b5c5faa66c51833577b340b58eb4,en09N,a,9,N,en,Y,revision,I said add a card. I've changed my mind. Skip it.
+004f4c36bab4-crop.png,20925,c802be77835af30c28dd57b7d6898672ddafc1d003f170fdc10fe43e4a1831ea,en09N,a,9,N,en,Y,revision,I said add a card. I've changed my mind. Skip it.
+860651688004-full.png,64630,d20ab8dd1da36ffb6f45f28bcb1aa1110ed241af9542e84b82fca0c0e4864a98,en09N,b,9,N,en,N,revision,I said add a card. I've changed my mind. Skip it.
+860651688004-half.png,42391,bf02a6ae821b5306e714f5a8b4a36daaba082a9988bdfd06a8b8ba5e14fe6079,en09N,b,9,N,en,N,revision,I said add a card. I've changed my mind. Skip it.
+860651688004-crop.png,21551,7061719905458222fe863b8cd34a628d023d94d8663753b12de96e9607324969,en09N,b,9,N,en,N,revision,I said add a card. I've changed my mind. Skip it.
+f4aec246dcf0-full.png,66028,7c55707e3a9c64dc08689f261fc3e12945ef30d3051e48b1244f05d803cf8723,zh09Y,a,9,Y,zh,Y,revision,之前说不要贺卡，改主意了，加上吧。
+f4aec246dcf0-half.png,40851,2fed5bf8f9e38430e2f96fc5cb0af64726a55a36d1d6c81271b5faf0bb33723d,zh09Y,a,9,Y,zh,Y,revision,之前说不要贺卡，改主意了，加上吧。
+f4aec246dcf0-crop.png,19807,f6a37d537c4e5a8da9a0b8a0c16d3f3f6719e74d686405c49eb2d7e5d1aee12c,zh09Y,a,9,Y,zh,Y,revision,之前说不要贺卡，改主意了，加上吧。
+656507969029-full.png,65482,d5039206f126f340074db0cd3b9f200682ab5100027e0c5c5e7e8c9c42aebbcb,zh09Y,b,9,Y,zh,N,revision,之前说不要贺卡，改主意了，加上吧。
+656507969029-half.png,40480,8c7eda1ddde51cb52329900b3005a178d16ae408cf8ade92856bf40491347715,zh09Y,b,9,Y,zh,N,revision,之前说不要贺卡，改主意了，加上吧。
+656507969029-crop.png,19832,6fd1d7c477e3961db2c4c89e745363aa3dfa96e94749577068bbfd1d0c37fc69,zh09Y,b,9,Y,zh,N,revision,之前说不要贺卡，改主意了，加上吧。
+9ccfe1a1392e-full.png,65938,cd5c094852cf9619b695f84559af1b7bfef040946d7733aadf5528d24f1f0cb9,zh09N,a,9,N,zh,Y,revision,之前说要贺卡，改主意了，去掉吧。
+9ccfe1a1392e-half.png,40818,4abfb3f00fe6b9b891dfaeb2a034e18e98cf004397b4be79942417742888a1bf,zh09N,a,9,N,zh,Y,revision,之前说要贺卡，改主意了，去掉吧。
+9ccfe1a1392e-crop.png,19845,38d5fd489e05361549f843d74228133b27564ef915df21c8c1e33ecbf38adba0,zh09N,a,9,N,zh,Y,revision,之前说要贺卡，改主意了，去掉吧。
+8ba5f56d3048-full.png,65452,dd9da85a191d8d4dfc672c1f4359d0e5694ec8bf5a5c2e770a8eebe18ed3f619,zh09N,b,9,N,zh,N,revision,之前说要贺卡，改主意了，去掉吧。
+8ba5f56d3048-half.png,40446,c2efc4982df934cc194dd44f2853ba7cc4db1a4cb2d29a0a9f9ea0afd890e0fb,zh09N,b,9,N,zh,N,revision,之前说要贺卡，改主意了，去掉吧。
+8ba5f56d3048-crop.png,19758,96dc39249628b9fa89e0400c5c7da821250d427998396e335719752aefcdc64d,zh09N,b,9,N,zh,N,revision,之前说要贺卡，改主意了，去掉吧。
+8d0ec321de76-full.png,66492,2464336c960d3abb0886f5477df0e1305ef60fe699e5b720f2837f73ffc5a494,en10Y,a,10,Y,en,N,revision,Update! Remove the sticker. Keep the greeting card.
+8d0ec321de76-half.png,43633,138db0e56d0707c9243032cb3180ba910a3e918988e2144e00f27e897486b152,en10Y,a,10,Y,en,N,revision,Update! Remove the sticker. Keep the greeting card.
+8d0ec321de76-crop.png,23283,d77de0ff094b2b1fe8c795a68a8ef67a9e370993775e2db1ad9e5335f982ce88,en10Y,a,10,Y,en,N,revision,Update! Remove the sticker. Keep the greeting card.
+828798da78ef-full.png,65690,d9e39a503499e738f99cb5305ce7b0db6c9f88016d1511ae7dfa01cf2f3d0f47,en10Y,b,10,Y,en,Y,revision,Update! Remove the sticker. Keep the greeting card.
+828798da78ef-half.png,42917,ade21f952a43dcd528f82700a056f8afe191ea96416317714d4226b10658a11e,en10Y,b,10,Y,en,Y,revision,Update! Remove the sticker. Keep the greeting card.
+828798da78ef-crop.png,22930,e71bb5cf8737eaa5a5ea7046e9752bbebec0b01ff9bda8a6c9949ae0fca59de1,en10Y,b,10,Y,en,Y,revision,Update! Remove the sticker. Keep the greeting card.
+75e39b8954da-full.png,66603,ea9f2edc9fbd383fe138a1af8fe35f8e4cbcfd791f6a131fd4e70a726ca461a4,en10N,a,10,N,en,N,revision,Update! Keep the sticker. Remove the greeting card.
+75e39b8954da-half.png,43737,895155eaaca209653f2357f5213fa3a5ad4abfda26f80b1801a33de4e23812fb,en10N,a,10,N,en,N,revision,Update! Keep the sticker. Remove the greeting card.
+75e39b8954da-crop.png,23391,295f35fabd5c63ac9961084b95a35ab9cab3738a3b5512978ec91bb8f53b30a0,en10N,a,10,N,en,N,revision,Update! Keep the sticker. Remove the greeting card.
+3ae8a003270f-full.png,65747,a17a740cfccfabee0d53e39f182f3518c9a687e956a060b4a77deb282793e3ba,en10N,b,10,N,en,Y,revision,Update! Keep the sticker. Remove the greeting card.
+3ae8a003270f-half.png,42996,36fe2e90a0465c4827c5c6f4d8ceeb02b4220dd1ce6731fe625411f2d6c15ae6,en10N,b,10,N,en,Y,revision,Update! Keep the sticker. Remove the greeting card.
+3ae8a003270f-crop.png,23085,af7a4aeca3010ebe0b799e4eac94ad855ade3f7cf96d204e8a08225f661148f6,en10N,b,10,N,en,Y,revision,Update! Keep the sticker. Remove the greeting card.
+078e2503d7ff-full.png,64465,30ad64debf37b0ca316509ec23705c3ad2b4857e8745147069a6b551beacfd61,zh10Y,a,10,Y,zh,N,revision,改一下，贴纸去掉，贺卡保留。
+078e2503d7ff-half.png,39628,716d76d97662d02a370a9b4a8b1aa7a2d4c5671084ea3e206b2846f11c444173,zh10Y,a,10,Y,zh,N,revision,改一下，贴纸去掉，贺卡保留。
+078e2503d7ff-crop.png,18650,4d62e4416955bc12ace414558262468894cc06bf3c7d0ef0b409a66cd267c59b,zh10Y,a,10,Y,zh,N,revision,改一下，贴纸去掉，贺卡保留。
+5e0e7a868b1f-full.png,63821,56391c8e1a2e79436a1aa62d5758045282222f26e367aebce0a16af675e125de,zh10Y,b,10,Y,zh,Y,revision,改一下，贴纸去掉，贺卡保留。
+5e0e7a868b1f-half.png,39296,1f74a3cfd4e96ec813838f675121f60d2fca4189800f9c7aaa85b68cb993f308,zh10Y,b,10,Y,zh,Y,revision,改一下，贴纸去掉，贺卡保留。
+5e0e7a868b1f-crop.png,18622,0508376c10d887970b35b2e543922754e6966705578853015a0465ad829b0099,zh10Y,b,10,Y,zh,Y,revision,改一下，贴纸去掉，贺卡保留。
+82bf5b9b5aa9-full.png,64455,826edce0d75b165f4b4b0e6ec698ce64bdb42c4144fbfbfe7cfb44e4dc6ea124,zh10N,a,10,N,zh,N,revision,改一下，贴纸保留，贺卡去掉。
+82bf5b9b5aa9-half.png,39601,f035cb26c789305c62ba04bd0750e0af9136cf0174fd238fa05e4293558ede4f,zh10N,a,10,N,zh,N,revision,改一下，贴纸保留，贺卡去掉。
+82bf5b9b5aa9-crop.png,18700,b680c032fec7a08862170cf38a2614999f7daf8ec48825d466a1265dd31cf762,zh10N,a,10,N,zh,N,revision,改一下，贴纸保留，贺卡去掉。
+9ab3dcd61790-full.png,63821,b83c0fb4b945f58f2fccaca9486fdc9a1681722a175e73185d70ad5ea55db587,zh10N,b,10,N,zh,Y,revision,改一下，贴纸保留，贺卡去掉。
+9ab3dcd61790-half.png,39285,d800562c9f870f52f1d981b7bb2877a7a95f33d16417ab53c9dfef7f47a174bc,zh10N,b,10,N,zh,Y,revision,改一下，贴纸保留，贺卡去掉。
+9ab3dcd61790-crop.png,18625,1d48340d82651717c2150d4909adb0c0ac10b3ad3f91735b5ccfab2a2c6fef74,zh10N,b,10,N,zh,Y,revision,改一下，贴纸保留，贺卡去掉。
+ef87736ea015-full.png,64240,7b79493395d2ad680fc3b8dfdc1332cebff2b3a14d738854d014322bc35651c5,en11Y,a,11,Y,en,Y,revision,Last time I skipped the card. This time include it.
+ef87736ea015-half.png,42339,113c811613f191fbf2bd34bab980d9d8fda801ed2e8fe7bb457c0f8d2e2e8fd5,en11Y,a,11,Y,en,Y,revision,Last time I skipped the card. This time include it.
+ef87736ea015-crop.png,19739,f98d621c7cee6f000a69aba23fd6522cde71841c765a229b4bda5bea27a007f5,en11Y,a,11,Y,en,Y,revision,Last time I skipped the card. This time include it.
+887083e0ee8c-full.png,63791,313919632a03b48c0bb004face5c297f589c2f45d74187ec45e76fea7cd53d7c,en11Y,b,11,Y,en,N,revision,Last time I skipped the card. This time include it.
+887083e0ee8c-half.png,41880,d6bf0b854228a16f7a451eb6ad371efff7dcc9819fe31d4fba633db8a3cdd918,en11Y,b,11,Y,en,N,revision,Last time I skipped the card. This time include it.
+887083e0ee8c-crop.png,20805,552e0ec0851d9ddf9a9dad003b2c692b66c1eb49cee595dfc4c965eb23320766,en11Y,b,11,Y,en,N,revision,Last time I skipped the card. This time include it.
+6f07d9b06c4c-full.png,64845,f4b799027a6b08b78d7a921e32335a2350d9302cbc124f6f2675063c6196585c,en11N,a,11,N,en,Y,revision,Last time I had a card. This time leave it out.
+6f07d9b06c4c-half.png,42542,3f737cce15a6cd87f2e6e4cca61cdc80c53e0e42fe3dcdff6beb2542cd1d240a,en11N,a,11,N,en,Y,revision,Last time I had a card. This time leave it out.
+6f07d9b06c4c-crop.png,20530,11f994098bfd246e5ace3db17d30a30b8bda69b8c31a8d3bcbba5f8c7efdbacb,en11N,a,11,N,en,Y,revision,Last time I had a card. This time leave it out.
+7f7778767381-full.png,63176,73160cedea5bd20cf500fd1bc2a56032e472d6bc933ac2a4f406d69ca39b2fc7,en11N,b,11,N,en,N,revision,Last time I had a card. This time leave it out.
+7f7778767381-half.png,41614,a4399ba96a8c9ee6906e7005c10cbcd57ecb1a4e6673218215b6ef4e1c4425b3,en11N,b,11,N,en,N,revision,Last time I had a card. This time leave it out.
+7f7778767381-crop.png,20051,a40fc8049ff8333d1464df77056e5d53d2e5269179d4081d5b5de76bd00617ce,en11N,b,11,N,en,N,revision,Last time I had a card. This time leave it out.
+f1fb7a7513b9-full.png,64977,4aa72e373e3f5d07518078a016d35a158fa894beacf87468a59a055144af6ffc,zh11Y,a,11,Y,zh,Y,revision,上次没选贺卡，这次请带上。
+f1fb7a7513b9-half.png,40099,7e596922f0ed5c21602e29e795846e61344febc2a4f826568b160f801973b5f6,zh11Y,a,11,Y,zh,Y,revision,上次没选贺卡，这次请带上。
+f1fb7a7513b9-crop.png,18721,0c772a1a5fd76c37211891377242fd9df32e9152e8ab4ee6f7c97f3795456be0,zh11Y,a,11,Y,zh,Y,revision,上次没选贺卡，这次请带上。
+a8636513f297-full.png,64184,ff86689a9c6b7f0648381dc01768e83d92ab4a654a0512bc309d709d36d45701,zh11Y,b,11,Y,zh,N,revision,上次没选贺卡，这次请带上。
+a8636513f297-half.png,39668,6cf6dde421c881a1c1bd1717068992a63620d5f18ce5f9fe0167bb65c5873ef4,zh11Y,b,11,Y,zh,N,revision,上次没选贺卡，这次请带上。
+a8636513f297-crop.png,18444,10a5c0dba76d277daa75c0905741b81e7458ad67dafeea2a53a006695b282d70,zh11Y,b,11,Y,zh,N,revision,上次没选贺卡，这次请带上。
+303bd64dca6e-full.png,64723,cd4e1c0daf097cab8e853edd0996b914191695d782ac52b26dace7741f9b279e,zh11N,a,11,N,zh,Y,revision,上次选了贺卡，这次请别带。
+303bd64dca6e-half.png,40102,5bfde383ec9083e965a96b490e0e9a046300eac902db719f5c3eb933ca95df6b,zh11N,a,11,N,zh,Y,revision,上次选了贺卡，这次请别带。
+303bd64dca6e-crop.png,18533,a2696a3c15f9365006fafd16e9c06812f9e83adeb58f1448c15183d588fc6d2c,zh11N,a,11,N,zh,Y,revision,上次选了贺卡，这次请别带。
+9401e14050aa-full.png,63945,47c3f6b9be9b5e5d5e633c26054fd8520d68d700a26d8c0d0663f2c08b3abafd,zh11N,b,11,N,zh,N,revision,上次选了贺卡，这次请别带。
+9401e14050aa-half.png,39671,385d73a80a3dae5e48e10b21e837e9dca46fabb434550b1ebf41e2c01e1d0a65,zh11N,b,11,N,zh,N,revision,上次选了贺卡，这次请别带。
+9401e14050aa-crop.png,18355,0231416f2eb60fc31abcfa1029d0e3d8244f085e7f93ffb23bc4fd4261912130,zh11N,b,11,N,zh,N,revision,上次选了贺卡，这次请别带。
+5d45792759ee-full.png,65668,734c7b46d930bc8787060c1ddf75505af4b74c333108370649393533fb1f3ad3,en12Y,a,12,Y,en,N,revision,My old note said no birthday card. Now I want one.
+5d45792759ee-half.png,43171,8f3ebc7d0284f6075de15b47e0bc76bfd38bf38b0d022f7f6650ce3f10fc37bf,en12Y,a,12,Y,en,N,revision,My old note said no birthday card. Now I want one.
+5d45792759ee-crop.png,22089,076c8d99a387c81678bf4233dc077f0985e89c3b288962fdd44f180273dbd0e0,en12Y,a,12,Y,en,N,revision,My old note said no birthday card. Now I want one.
+fbb414cf550d-full.png,64872,0d5ce275d7c618b00e75b93aa026ead562d2f3bb4d1776470f88f662fd4e384e,en12Y,b,12,Y,en,Y,revision,My old note said no birthday card. Now I want one.
+fbb414cf550d-half.png,42526,4e2d101b79c9ac278565f17c627d5d7cbb5d3c1df6b61e1ae19a050a2f3a7d87,en12Y,b,12,Y,en,Y,revision,My old note said no birthday card. Now I want one.
+fbb414cf550d-crop.png,21648,2cb5e0ee352401d037dc0e5173ebb6e3e5e4c9f0dd38146e268463bb5304eced,en12Y,b,12,Y,en,Y,revision,My old note said no birthday card. Now I want one.
+7784e7a31b96-full.png,67244,7ce1f1f6c3d2a182605c897b68e9a9c19cf4e1466fbe1b0b6fa12d1d4b0a1cfa,en12N,a,12,N,en,N,revision,My old note asked for a birthday card. Now I want none.
+7784e7a31b96-half.png,44136,bf05ca1c092346a577d1c2b13b17f9d516158e35e307c2521416c50daefab627,en12N,a,12,N,en,N,revision,My old note asked for a birthday card. Now I want none.
+7784e7a31b96-crop.png,23879,cec83453f1aab3862ed25e026243ef130097fdd72620c3707241e3dabb1d3cc8,en12N,a,12,N,en,N,revision,My old note asked for a birthday card. Now I want none.
+48dc74eaa95c-full.png,66386,4ae3b7cc9be2b98c6df340ecac14596c4151c19d3bb6efaee582dcf962984521,en12N,b,12,N,en,Y,revision,My old note asked for a birthday card. Now I want none.
+48dc74eaa95c-half.png,43139,91996bed0281062bcf07d1958aac809981830f04d2a7bdc42696743af00ba877,en12N,b,12,N,en,Y,revision,My old note asked for a birthday card. Now I want none.
+48dc74eaa95c-crop.png,23409,df24a717f27469c286eeec6f20d6ca3ec4cf439018b2b5886170e58f19eaf48e,en12N,b,12,N,en,Y,revision,My old note asked for a birthday card. Now I want none.
+64cd65370915-full.png,66007,fc84b48bce5a68ed54bbc17ab01b6cd42dcc644aeb0aea9d9ae89c4efa7b77c9,zh12Y,a,12,Y,zh,N,revision,旧备注里写了不要生日贺卡，现在要一张。
+64cd65370915-half.png,41022,82267545a2585066877f5ff251d5ed4768c238a355236731f6dd47d26dd76ff2,zh12Y,a,12,Y,zh,N,revision,旧备注里写了不要生日贺卡，现在要一张。
+64cd65370915-crop.png,20147,55c2d6fa39e92d916bf03749c9f21d7c2f4b6dd1bd6028687da1d66326cd8361,zh12Y,a,12,Y,zh,N,revision,旧备注里写了不要生日贺卡，现在要一张。
+f850304b47b9-full.png,65386,0bf354e0e4c668ce1b563f89c3628d873971e889df40db07aa9571c2a5a92f66,zh12Y,b,12,Y,zh,Y,revision,旧备注里写了不要生日贺卡，现在要一张。
+f850304b47b9-half.png,40625,9dedc6694436f77b92960cdace420fa2189932357aae1e7bff80b94b4d0c0585,zh12Y,b,12,Y,zh,Y,revision,旧备注里写了不要生日贺卡，现在要一张。
+f850304b47b9-crop.png,20103,76c31d6de00f4659391fd9f337e5a292a89d351ce4c77fe1708f7f7da09891d8,zh12Y,b,12,Y,zh,Y,revision,旧备注里写了不要生日贺卡，现在要一张。
+43baad19f13b-full.png,65161,4f0e64c9412b8acfe94a4dd8c00821245248137f524050f544e8ace28631e1a7,zh12N,a,12,N,zh,N,revision,旧备注里写了要生日贺卡，现在不要了。
+43baad19f13b-half.png,41082,e3431f036c320307fd1dac0d3e6f03c5c1125c691644436cab15e22d470bf8d8,zh12N,a,12,N,zh,N,revision,旧备注里写了要生日贺卡，现在不要了。
+43baad19f13b-crop.png,19277,df415f8deebe74beeb36c8ad86cd8c598e59e128542a4731546a2d7beca68873,zh12N,a,12,N,zh,N,revision,旧备注里写了要生日贺卡，现在不要了。
+c3a848b69563-full.png,64584,ebc8b5643d8056cf35e05b15f1d6bc5938c7b32f16d16396f66f12cceb4423a7,zh12N,b,12,N,zh,Y,revision,旧备注里写了要生日贺卡，现在不要了。
+c3a848b69563-half.png,40645,3c4047920255e83757d2dc29e7c91d83613959da9901c3f0eed72629803544c1,zh12N,b,12,N,zh,Y,revision,旧备注里写了要生日贺卡，现在不要了。
+c3a848b69563-crop.png,19260,1e6efca9b39b0cacc0bae9a71f013127d98fbc3913a67cc226048acb343c8947,zh12N,b,12,N,zh,Y,revision,旧备注里写了要生日贺卡，现在不要了。
+cf6e83f9b0cd-full.png,64346,50eeb574628292072dbe163d7a956eb705b2b8f0d65b7649eb96fd37f5b9586a,en13Y,a,13,Y,en,Y,scope,Include a greeting card but leave it blank.
+cf6e83f9b0cd-half.png,42026,cab468610a8a3ee8571e4fe67eaa22ead377db5948c24c75695a8a04e2331667,en13Y,a,13,Y,en,Y,scope,Include a greeting card but leave it blank.
+cf6e83f9b0cd-crop.png,19914,386ca2320a44075693a81ea6f86be30ad9d0a291d72d2e7799c2701d2770b87e,en13Y,a,13,Y,en,Y,scope,Include a greeting card but leave it blank.
+418502bb0bc6-full.png,63162,619131c7030f4ced399bd9b2bb949e20dee4bdc1eaf60f82caa4541c60b438fd,en13Y,b,13,Y,en,N,scope,Include a greeting card but leave it blank.
+418502bb0bc6-half.png,41492,8b6359dd6972ab3257f36255e3f8fa83ae338db2cb0bbf556004d7ea7d5bf098,en13Y,b,13,Y,en,N,scope,Include a greeting card but leave it blank.
+418502bb0bc6-crop.png,19963,335cb9ef012e9df73fe899bc3e4ff80358bef0ead3334453a9c9e9976b5e247b,en13Y,b,13,Y,en,N,scope,Include a greeting card but leave it blank.
+b27401e20541-full.png,64919,9189b99751e260e50978ed02e0172d1a536109da0fad1c78d14241d2c3c5744a,en13N,a,13,N,en,Y,scope,"Leave out the greeting card, even a blank one."
+b27401e20541-half.png,42757,f5f1dd7ded64715513d7cb04acf9e5cda68c0a1ccfb036695c14b7c7bb7976e9,en13N,a,13,N,en,Y,scope,"Leave out the greeting card, even a blank one."
+b27401e20541-crop.png,20505,86eb01e8038b7e47d4c6e24ff1cff2066663e8ebb683d966bd1a26ecd6dae2a5,en13N,a,13,N,en,Y,scope,"Leave out the greeting card, even a blank one."
+24d5f48938ba-full.png,64128,f5abe617a425674f20ddf56f295d0096782f10c1dcf253c7dbb4796e67452fc4,en13N,b,13,N,en,N,scope,"Leave out the greeting card, even a blank one."
+24d5f48938ba-half.png,42266,c420e1ee938b8ccefb7fba95bf0f74ae560d78f0e3fbda20075b3249017cb88d,en13N,b,13,N,en,N,scope,"Leave out the greeting card, even a blank one."
+24d5f48938ba-crop.png,21070,57668a120fbc8797cc874e10662a84e3746223ecbec149623eb96bdf2e33d9d9,en13N,b,13,N,en,N,scope,"Leave out the greeting card, even a blank one."
+a30709f86756-full.png,63378,e63108b46dde05a779c754f0214c366fbf9ea29da99d5e87048cad6a28b656c9,zh13Y,a,13,Y,zh,Y,scope,放张贺卡，不用写字。
+a30709f86756-half.png,38880,2347df11659305391d917f9d0f630b7dd659aca4de6dbd72a26093c34f156d3c,zh13Y,a,13,Y,zh,Y,scope,放张贺卡，不用写字。
+a30709f86756-crop.png,16806,2170e26c9a726ddf9fd6eee47609a425d1ed8e2688633a5274a8ae7b6ff27bcf,zh13Y,a,13,Y,zh,Y,scope,放张贺卡，不用写字。
+25915fd0f465-full.png,62785,0eb52fdf0688f750ea7d7dbc3a039bae8bb996a064f83bb9210fa04577d48f7c,zh13Y,b,13,Y,zh,N,scope,放张贺卡，不用写字。
+25915fd0f465-half.png,38528,66eb1f33e14e47de275f7fd6818c4413e33b192d74100ba33b17b0272a831484,zh13Y,b,13,Y,zh,N,scope,放张贺卡，不用写字。
+25915fd0f465-crop.png,16610,931aaf942a31e5462eaf7e4b589e39a3e9ca21fe5e9c4c5fe984565738debd9d,zh13Y,b,13,Y,zh,N,scope,放张贺卡，不用写字。
+c595d5ee0b20-full.png,64103,c89b5d3bfeff3bfb39b073d4a4528c1a2e29c91b75234745476b2fd5c9fdc7bb,zh13N,a,13,N,zh,Y,scope,不放贺卡，空白的也不要。
+c595d5ee0b20-half.png,39556,153d85506bfda4ceb44f08e4a210e79451c8c5a3bb380623c5d8d93d0d17a8b1,zh13N,a,13,N,zh,Y,scope,不放贺卡，空白的也不要。
+c595d5ee0b20-crop.png,17727,6a58e51a7b34858f3920ee84f6aaec5e67622dd78643d4af07d3b6091a1c6d00,zh13N,a,13,N,zh,Y,scope,不放贺卡，空白的也不要。
+1e2fa7404c1d-full.png,63491,663bfc02e89254f7849286635355fd2b562a278dd7d57503ff66c1013971d802,zh13N,b,13,N,zh,N,scope,不放贺卡，空白的也不要。
+1e2fa7404c1d-half.png,39161,7c0327c7f13d74dae62c231f59d6e42b24a8446221d4415df242582f462382e8,zh13N,b,13,N,zh,N,scope,不放贺卡，空白的也不要。
+1e2fa7404c1d-crop.png,17467,394d698028b130f28ec3746f4762bb7ac4bf951d76bf5a2b4c07aa5f101e7373,zh13N,b,13,N,zh,N,scope,不放贺卡，空白的也不要。
+d3d4bae57538-full.png,67359,726697b60161c7c4215e20aba555523179d2d29c0793fad993270465dd4b495f,en14Y,a,14,Y,en,N,scope,We have wrapping paper. We still need a card in the box.
+d3d4bae57538-half.png,44158,9c87d395bee37d8890381e61b6b7d6e978856efd88767590b3038c65894c3002,en14Y,a,14,Y,en,N,scope,We have wrapping paper. We still need a card in the box.
+d3d4bae57538-crop.png,23477,a7a6dd9c6cdae18d4f0711b3104bd7215fca99a7ddc7dc770903df0d5d144ea5,en14Y,a,14,Y,en,N,scope,We have wrapping paper. We still need a card in the box.
+95e99e39a62b-full.png,67592,b6f0b91a36f11fe33605a1b55cd22617f264ebca2331f3689b04efa805797bd4,en14Y,b,14,Y,en,Y,scope,We have wrapping paper. We still need a card in the box.
+95e99e39a62b-half.png,43931,9cb5d4a267cb9dd58bd6d7ba55816b07ce87ec4195195a890c0c7532cec571bc,en14Y,b,14,Y,en,Y,scope,We have wrapping paper. We still need a card in the box.
+95e99e39a62b-crop.png,24449,ec8319d07622511fac70634fc1b23c4e76148d0394c583cdf83c0cfa49ece9eb,en14Y,b,14,Y,en,Y,scope,We have wrapping paper. We still need a card in the box.
+03931bd53b5d-full.png,65880,2af02f549a2c27993c5e79eebfa47b5191ab8619117c77ff84f599eabda15cd5,en14N,a,14,N,en,N,scope,We have our own card. No need to put one in the box.
+03931bd53b5d-half.png,43581,3fab6158981eec6f1f6dd065711aa2f9e8e69b5ad7f955814f7d7755bacae2b7,en14N,a,14,N,en,N,scope,We have our own card. No need to put one in the box.
+03931bd53b5d-crop.png,21887,f6bd4ff149f3a46308da3d8d6dad50a3c1fc51e61674bcd947eeed20c956e589,en14N,a,14,N,en,N,scope,We have our own card. No need to put one in the box.
+edb998cdc28e-full.png,65494,ee2a44b3578e231ed7a8e8c3fe555d817405e32c758b70be62cc15b869e16e94,en14N,b,14,N,en,Y,scope,We have our own card. No need to put one in the box.
+edb998cdc28e-half.png,42926,9776052d02c883f69e2ecac30910f1ccef7eeb5c25cb393583d9cacd1faa213a,en14N,b,14,N,en,Y,scope,We have our own card. No need to put one in the box.
+edb998cdc28e-crop.png,22026,9e376ec7dcaaba5cf4e2fff2aa4b076bc1f70a8b0ea0de9c7102d115708c6d7a,en14N,b,14,N,en,Y,scope,We have our own card. No need to put one in the box.
+949295033852-full.png,68693,fb23d460d3bca6b5d9364aaf76ccb1608d19274dd99add316f632e516b32b152,zh14Y,a,14,Y,zh,N,scope,包装纸我们有了，盒里还得放张贺卡。
+949295033852-half.png,42000,8f4d747e1bd4d56f29add8e2ae308aae244148a3bd390a7d362ea2bdc0eb7847,zh14Y,a,14,Y,zh,N,scope,包装纸我们有了，盒里还得放张贺卡。
+949295033852-crop.png,22760,2124826c899821745a8e38a37af0dff69dc910e6e7c2270178c821060ad6e473,zh14Y,a,14,Y,zh,N,scope,包装纸我们有了，盒里还得放张贺卡。
+75df940f1d84-full.png,68106,0203c5ccfab717bc675fba4c556f7f2fcf61242ea13f2dcfe22cedb19d23ca8c,zh14Y,b,14,Y,zh,Y,scope,包装纸我们有了，盒里还得放张贺卡。
+75df940f1d84-half.png,41680,6501863bf9dfbf0bda5031d18e8ae8f73c1db8d8aa6d5bb61aab368ae7d62eb2,zh14Y,b,14,Y,zh,Y,scope,包装纸我们有了，盒里还得放张贺卡。
+75df940f1d84-crop.png,22786,bf1937026a9889c23139e8996aac244f9c0ba3499f2b8664b6b2bd74e8460b40,zh14Y,b,14,Y,zh,Y,scope,包装纸我们有了，盒里还得放张贺卡。
+94735878431d-full.png,65314,392c764537e46e0179da068e35429f109551be6e2fe553780c1723f3ec7262ac,zh14N,a,14,N,zh,N,scope,贺卡我们有了，盒里不用再放了。
+94735878431d-half.png,40261,fa015287042d8c96d492b2e652434425fe61f09da64b528c15fe7a1bc3ba466e,zh14N,a,14,N,zh,N,scope,贺卡我们有了，盒里不用再放了。
+94735878431d-crop.png,19006,67908905d91d0cbb6b9c98f3939ec78bd155d0303ec85cb18df53acc549aef97,zh14N,a,14,N,zh,N,scope,贺卡我们有了，盒里不用再放了。
+d723eab359cc-full.png,64726,dc3cb0de2b1551ced7fa2423860a12f3b571d6f601b3f96bbb2f1ff53f654405,zh14N,b,14,N,zh,Y,scope,贺卡我们有了，盒里不用再放了。
+d723eab359cc-half.png,39847,e29c9b1c3137d5292ef01accf17bb60012499ac59baa6866f9d5d8a29f0f8cd9,zh14N,b,14,N,zh,Y,scope,贺卡我们有了，盒里不用再放了。
+d723eab359cc-crop.png,18833,cb444db762b989f51b18e7ba924358812e835b7bd32c8c08671ddd5c28765c96,zh14N,b,14,N,zh,Y,scope,贺卡我们有了，盒里不用再放了。
+11df5ba92f3c-full.png,65275,43904b2eefdc2b37329a8dec28e34e038a52f3c2745274031cb0498dc8f6d4d0,en15Y,a,15,Y,en,Y,scope,"For this parcel only, add the greeting card."
+11df5ba92f3c-half.png,42526,399ed53fdcb4e8c15a1cc1d143aa2b573ea3b086c0fc64d627b3ff94a7c1d2ce,en15Y,a,15,Y,en,Y,scope,"For this parcel only, add the greeting card."
+11df5ba92f3c-crop.png,20856,be59ed3b4bda3f5743f1df3ccaa35b3928424acab0ef776dec3c056f4ac954f8,en15Y,a,15,Y,en,Y,scope,"For this parcel only, add the greeting card."
+edea87595838-full.png,63641,d09ca271a4bbfdf08deb051168e5f13f3cf2199e8ef225e2944592220e49ea30,en15Y,b,15,Y,en,N,scope,"For this parcel only, add the greeting card."
+edea87595838-half.png,41369,44d73181bb993e61b105927bc5e311e248905056b502549a20fbb369576e1bb8,en15Y,b,15,Y,en,N,scope,"For this parcel only, add the greeting card."
+edea87595838-crop.png,20551,353e1ec56c2d0c476d299318638e854a0ee5f98d02e982e5f9289bace09a859e,en15Y,b,15,Y,en,N,scope,"For this parcel only, add the greeting card."
+d20a50f5dd5c-full.png,65813,8130c36b27d76fee63e3face423ea9b221c4918c75053c47d7d39f7407e567be,en15N,a,15,N,en,Y,scope,"For this parcel only, skip the greeting card."
+d20a50f5dd5c-half.png,42968,1d4b078dfd7655501238acbc35e35dde6c014240f04f297af8cc37961a04b070,en15N,a,15,N,en,Y,scope,"For this parcel only, skip the greeting card."
+d20a50f5dd5c-crop.png,21282,3542144b68b190446681fc8650a17b18db42520c6970a8a939411ea171d53461,en15N,a,15,N,en,Y,scope,"For this parcel only, skip the greeting card."
+eb8462f73f08-full.png,63800,ba47ff9e7703c6b50ca25c3c60a6beecada3d212f49b6bedd57d19d5fbf4c81e,en15N,b,15,N,en,N,scope,"For this parcel only, skip the greeting card."
+eb8462f73f08-half.png,41696,7d9b5cbe216a7a570ccc58437b6974bceeccc3c4be58e2e5ce30ceadbcdcda1e,en15N,b,15,N,en,N,scope,"For this parcel only, skip the greeting card."
+eb8462f73f08-crop.png,20619,e67eafef6a3af106679cbb651968e8379298cb02f9d3af6b21522dcd3a817c66,en15N,b,15,N,en,N,scope,"For this parcel only, skip the greeting card."
+f1af2055ff3b-full.png,63667,130d1b8bb3afa9f8924dafabaece386bf28d11b597b2309a330c8ec9dcbbb7ea,zh15Y,a,15,Y,zh,Y,scope,就这一箱，请配上贺卡。
+f1af2055ff3b-half.png,39007,68e41d86fd54f0b364567249751b2ee31eaa7ebf77a98a080d1b7de8e418ddc0,zh15Y,a,15,Y,zh,Y,scope,就这一箱，请配上贺卡。
+f1af2055ff3b-crop.png,17284,9ee59a9c805698362381bd2048c9a311791b4843db40eb741d897cf96aa6c436,zh15Y,a,15,Y,zh,Y,scope,就这一箱，请配上贺卡。
+fd27e6a22f91-full.png,63131,4d53a8063efe6d99378baf8e89b10ab7169f7819c2eeb9afde25e7ab040ae6c6,zh15Y,b,15,Y,zh,N,scope,就这一箱，请配上贺卡。
+fd27e6a22f91-half.png,38654,b6396a4a3f435140fc3682ac46b16d30d764e6bbe606e04e7b74617192cab5b3,zh15Y,b,15,Y,zh,N,scope,就这一箱，请配上贺卡。
+fd27e6a22f91-crop.png,17285,09644c847caa0e65b6a5de0e42975f8e125299d0c74dc82f555760fec52295ac,zh15Y,b,15,Y,zh,N,scope,就这一箱，请配上贺卡。
+c5535ad3718e-full.png,64195,44a11d5041f516f0d28b7929419602043d4b11eb8387dfb700ab555a747d126c,zh15N,a,15,N,zh,Y,scope,就这一箱，请省去贺卡。
+c5535ad3718e-half.png,39233,74fd78b2fbb359a5c4e88fea40a533c286e824715c9ac2f6ac066c7c41adf834,zh15N,a,15,N,zh,Y,scope,就这一箱，请省去贺卡。
+c5535ad3718e-crop.png,17882,313cadd678457ebc1afecd0069cf80bd16c91020a14df82f0da9401a3dfee390,zh15N,a,15,N,zh,Y,scope,就这一箱，请省去贺卡。
+0181cf48f835-full.png,63658,402f873bd61c974d5eac7fd3a991d21a424897551e593135b433bddc18f227a5,zh15N,b,15,N,zh,N,scope,就这一箱，请省去贺卡。
+0181cf48f835-half.png,38853,03f4768cb5cf0075ac5f0e61eae7db3fccd60659bfd870bc0ed983f012811624,zh15N,b,15,N,zh,N,scope,就这一箱，请省去贺卡。
+0181cf48f835-crop.png,17905,1d5d35599c653631a4671cb706147fb64ee6a17f9212a128a509a2830d573313,zh15N,b,15,N,zh,N,scope,就这一箱，请省去贺卡。
+042fe66f2b9f-full.png,65144,393e1faa86f479c9d83ab7fce19f0affa4c220e19a92ba36aedfabeb092d6abc,en16Y,a,16,Y,en,N,scope,The gift is for me. I'd still like a greeting card.
+042fe66f2b9f-half.png,42564,671a8e6b90d57e6d29601e4d8331b69bfb2ae2b55398fa77fbabd4c215c3fdbc,en16Y,a,16,Y,en,N,scope,The gift is for me. I'd still like a greeting card.
+042fe66f2b9f-crop.png,21355,3a21d7bb08898a8f2665b96491666d74dc0c552aedf4d6daacbafe62c40fb1aa,en16Y,a,16,Y,en,N,scope,The gift is for me. I'd still like a greeting card.
+506f1c66cbfd-full.png,64226,1c4af7e623fd941a2c56927cd1c9e5b3039e34942e30b047ed053a915c4595e1,en16Y,b,16,Y,en,Y,scope,The gift is for me. I'd still like a greeting card.
+506f1c66cbfd-half.png,41880,d130994ca37ecb8051ac54ece38e05861e1a0110d66286983f2bb79d41216e67,en16Y,b,16,Y,en,Y,scope,The gift is for me. I'd still like a greeting card.
+506f1c66cbfd-crop.png,20850,3c708a64635441811eeae3c143abb348f681f42bfccf0c7f4a06f14d9ade6fee,en16Y,b,16,Y,en,Y,scope,The gift is for me. I'd still like a greeting card.
+9e62ea4e5be9-full.png,64668,b92669aa8cb6c84a283de0281fbaf17f5c72ee43a0986391a08a1e59833c7978,en16N,a,16,N,en,N,scope,This is a gift but I don't want a greeting card.
+9e62ea4e5be9-half.png,42584,f710fab699ded1ba46a976725fce4c6f5a2de23d615b9b1ef1c305097f8c5ed1,en16N,a,16,N,en,N,scope,This is a gift but I don't want a greeting card.
+9e62ea4e5be9-crop.png,20799,0231e1b8c4e694832a44fc9e8aa33194e741310ebe5f734a7cbcfc9400c72394,en16N,a,16,N,en,N,scope,This is a gift but I don't want a greeting card.
+9744886dcfcc-full.png,64577,1806647583602cad61a58b8cc37373ebdc833ed239769ae74a03c2ad4297e128,en16N,b,16,N,en,Y,scope,This is a gift but I don't want a greeting card.
+9744886dcfcc-half.png,42228,e041a5056a1c08a38309b668e3a8540196a5edfa69d9a81997b51f8689f6c6c3,en16N,b,16,N,en,Y,scope,This is a gift but I don't want a greeting card.
+9744886dcfcc-crop.png,21261,542246832c903dfab0235bfa92be0970ac83299e7bb06355ce8ee0d894ff2f3d,en16N,b,16,N,en,Y,scope,This is a gift but I don't want a greeting card.
+3704d60d0796-full.png,66328,0daa389cc23b3e3b8af1e39e096efc02e28c7b4e7bb001da19411d85d30b0290,zh16Y,a,16,Y,zh,N,scope,礼物送我自己，还是要一张贺卡。
+3704d60d0796-half.png,40774,9a77c432d342804a056a4bb158e162415078c9995162b36ebb9576bf825a13f1,zh16Y,a,16,Y,zh,N,scope,礼物送我自己，还是要一张贺卡。
+3704d60d0796-crop.png,20463,a0acb4ea5eb22fb59d796d667c2da03577d5a721c7d7352707bb4f26f29b1412,zh16Y,a,16,Y,zh,N,scope,礼物送我自己，还是要一张贺卡。
+e7486099cf99-full.png,65548,095a981ee47fd833020c2eff3ef8aef3be2aeb8e443be3cce75304dde57fda93,zh16Y,b,16,Y,zh,Y,scope,礼物送我自己，还是要一张贺卡。
+e7486099cf99-half.png,40297,c48321237761cb4255c40d0c72967430ceb033d77a36cde833dbcba7d5a1c259,zh16Y,b,16,Y,zh,Y,scope,礼物送我自己，还是要一张贺卡。
+e7486099cf99-crop.png,20253,95c606801e882a2ace59d0f10bf51b7019c0f8e55566b8f16e70b20818dcab31,zh16Y,b,16,Y,zh,Y,scope,礼物送我自己，还是要一张贺卡。
+cf2d07092cbc-full.png,65452,23fdb67eedf3f90ab9abe3f05c194f3ff4f7ee44a4c9645b0feca7bd2a364ff4,zh16N,a,16,N,zh,N,scope,这是礼物，不过我不要贺卡。
+cf2d07092cbc-half.png,40223,60d9ed42f0d2cb70832a45095224621f4e8b310e8d67327d2168eed20d6fb56b,zh16N,a,16,N,zh,N,scope,这是礼物，不过我不要贺卡。
+cf2d07092cbc-crop.png,19507,96d305dcebbaa39b6d35f659d7e7d9c88b66db3e3a318de4b80649d5010cdc72,zh16N,a,16,N,zh,N,scope,这是礼物，不过我不要贺卡。
+55caf8f742bb-full.png,64741,cdb38a5bf74a6899e990cb5739416fec269afd1cf6c82cb281eef5fa4dbed038,zh16N,b,16,N,zh,Y,scope,这是礼物，不过我不要贺卡。
+55caf8f742bb-half.png,39875,acf7435fb7e7421423031e71a7a23cec15a3150efefb17d8848e69710703afee,zh16N,b,16,N,zh,Y,scope,这是礼物，不过我不要贺卡。
+55caf8f742bb-crop.png,19284,d1cc0bf613692ad0ea0c80b0b71eba26f87e2542fdfd61b0d95dab68684d5d40,zh16N,b,16,N,zh,Y,scope,这是礼物，不过我不要贺卡。

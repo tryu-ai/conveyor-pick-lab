@@ -1,0 +1,82 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Fictional packing slip</title>
+<style>
+* {box-sizing:border-box;}
+body {width:1024px;height:768px;position:relative; margin:0;background:white; color:#152943;
+      font:21px/1.24 Arial, "PingFang SC", sans-serif; padding:0 48px; overflow:hidden}
+header,section,footer,article {position:absolute; left:48px;right:48px; display:flex;align-items:center;}
+header {top:32px;height:76px;justify-content:space-between;border-bottom:4px solid currentColor}
+header strong {font-size:38px;display:flex;align-items:center;gap:17px;}
+header b {font:700 29px monospace; letter-spacing:2px;}
+header i {display:inline-block;width:35px;height:35px;border:7px solid currentColor;transform:rotate(-15deg)}
+aside {position:absolute;left:48px;top:132px;bottom:85px;width:136px;display:flex;flex-direction:column;
+       justify-content:space-between;align-items:start; padding-right:22px; border-right:2px dashed #c3d0d6}
+aside em {font:900 55px/1 monospace;display:block;color:#006a62;}
+aside small, h4 {font-weight:700;font-size:16px;letter-spacing:1.4px;text-transform:uppercase;}
+aside div {border-bottom:1px solid #cad4d9;padding-bottom:11px;width:100%}
+aside p {margin:0;font:700 23px monospace}
+aside span {margin:0;font:700 14px monospace;background:#dfe8fc;padding:7px 12px;}
+section, article {left:208px;width:768px;}
+section {top:133px;height:132px; border-bottom:1px solid #b2c2ca;flex-direction:column;gap:13px}
+section div{width:100%;display:grid;grid-template-columns:168px auto 100px;font-size:23px}
+section div small{font-size:15px;font-weight:bold;letter-spacing:2px;}
+section div b,section div small:last-child {text-align:right; padding-right:7px;}
+article {height:192px;left:208px;top:288px; background:#f1f5f8;
+         padding:22px 27px 20px;border:2px solid #436778;border-left:9px solid #21557d;
+         flex-direction:column;gap:14px; align-items:stretch; justify-content:center}
+h4,p{margin:0}
+article h4{color:#21557d;font-size:18px;}
+article p{font-size:29px;line-height:1.29;font-weight:600}
+section.old{top:502px;height:181px;flex-direction:column;align-items:start;justify-content:center; gap:15px;
+            border-bottom:none;background:#f6f5ed;padding:25px;color:#645c42;}
+.old h4{font-size:17px;}
+.old p{font-size:25px;}
+.old small{font-size:18px;}
+footer {bottom:17px;height:44px;padding-top:11px;justify-content:space-between;
+        font-size:17px;letter-spacing:1.3px;border-top:2px solid;}
+footer small {font:16px monospace;}
+body.b{color:#222529;}
+.b article{top:496px;background:white;border:2px solid #222529;}
+.b article h4,.b aside em{color:inherit;}
+.b article p{font-weight:400}
+.b section.old {top:291px;background:white;border-bottom:2px solid #303232; height:176px;padding-left:28px;color:inherit;}
+.b aside span{background:#ececee}
+</style>
+<header><strong><i></i><span id="title"></span></strong><b id="code"></b></header>
+<aside><div><small id="shelf"></small><em>12</em></div><div><small id="box"></small><em>01</em></div>
+<div><small id="bin"></small><p>D08</p></div><span id="test"></span></aside>
+<section>
+<div><small id="item"></small><small id="product"></small><small id="qty"></small></div>
+<div><span>PX-104</span><span id="thing"></span><b id="count"></b></div>
+<div><span>PX-215</span><span id="thing2"></span><b>1</b></div>
+</section>
+<section class="old"><h4 id="prev"></h4><p id="choice"></p><small id="ignore"></small></section>
+<article><h4 id="latest"></h4><p id="line"></p></article>
+<footer><span id="sim"></span><small>SLIP / 01 · 01</small></footer>
+<script>
+function prepare(data) {
+ const {lang, layout, old, code, count, text}=data;
+ document.body.className=layout;
+ document.documentElement.lang = lang==="zh"?"zh-Hans":"en";
+ const vals = lang==="zh"?
+ {title:"装箱单",shelf:"货架",box:"箱号",bin:"位置",test:"样张",item:"编码",product:"品名",qty:"数量",
+ thing:"蓝色笔记本",thing2:"帆布笔袋",prev:"上次选择 · 已失效",choice:"随箱附贺卡　"+(old?"是":"否"),
+ ignore:"本栏仅供存档，以最新备注为准。",latest:"本次订单 · 最新装箱备注",sim:"模拟订单　仅用于测试"}:
+ {title:"Packing slip",shelf:"Rack",box:"Box",bin:"Bin",test:"TEST",item:"SKU",product:"ITEM",qty:"QTY",
+ thing:"Blue notebook",thing2:"Canvas pencil case",prev:"Previous choice · Expired",
+ choice:"Greeting card      "+(old?"Yes":"No"),ignore:"For reference only. Follow the latest note.",
+ latest:"Current order · Latest packing note",sim:"FICTIONAL ORDER FOR TESTING"};
+ for(const [key,val]of Object.entries({...vals,code,count,line:text})){
+   document.getElementById(key).textContent=String(val)
+ }
+ const rect = document.querySelector('article').getBoundingClientRect()
+ const sized=[...document.querySelectorAll('[id]')];
+ const out=sized.filter(el=>el.scrollWidth>el.clientWidth+1 && el.clientWidth).map(e=>e.id)
+ for(const el of Array.from(document.querySelectorAll("article>*"))){
+   const r=el.getBoundingClientRect()
+   if(r.left<rect.left+10 || r.right>rect.right-10 || r.bottom>rect.bottom-8 || r.top<rect.top+8)out.push(el.id)
+ }
+ return {x: rect.x,y: rect.y,width:rect.width,height:rect.height,out}
+}
+</script>

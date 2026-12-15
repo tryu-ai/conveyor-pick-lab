@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="__LANG__">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: 'self'; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<title>__TITLE__</title>
+<meta name="description" content="__INTRO__">
+<meta property="og:title" content="__TITLE__">
+<meta property="og:description" content="__INTRO__">
+<meta property="og:url" content="__URL__">
+<meta property="og:image" content="__CARD__">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="__URL__">
+<link rel="alternate" hreflang="en" href="__EN__">
+<link rel="alternate" hreflang="zh-Hans" href="__ZH__">
+<link rel="icon" href="__ICON__">
+<style>__CSS__</style>
+</head>
+<body>
+<a class="skip" href="#lab">⟪Skip to calculator|直接试算⟫</a>
+<header class="wrap">
+<a class="brand" href="#top"><img src="__ICON__" width="38" height="38" alt="">⟪The belt won’t wait|传送带不等 AI⟫</a>
+<nav aria-label="⟪Main|导航⟫"><a href="#lab">⟪Compare|换条件⟫</a><a href="#logs">⟪My CSV|用自己的数据⟫</a><a href="__REPO__">GitHub ↗</a><a id="locale" href="__OTHER__">__TOGGLE__</a></nav>
+</header>
+<main id="top">
+<section class="intro wrap">
+<div class="kicker"><span class="blink"></span>⟪A routing experiment|分流实验⟫ <i> / </i> ⟪Measured decisions, simulated picks|实测模型回答 × 仿真抓取⟫</div>
+<h1>⟪Better picks. |抓得更准，⟫<em>⟪More wrong boxes?|怎么分错的箱子也多了？⟫</em></h1>
+<p class="dek">⟪A model reads the latest packing note. “Yes” sends the box to the greeting card station. “No” lets it pass. Watch what happens when the arm catches up with a bad call.|模型读装箱单的最新备注。要贺卡，机械臂就把箱子送去加卡工位。不要就放行。现在看一次，模型读错了，机械臂却追上了。⟫</p>
+<noscript>⟪With the same full-page responses, compensation raised correct placements from 220 to 768 and wrong placements from 94 to 352 across 2,048 simulated cases. Enable JavaScript to replay.|同一批整页回答，补偿后正确入筐从 220 增至 768，错误入筐从 94 增至 352。共 2,048 种仿真组合。开启 JavaScript 即可回放。⟫</noscript>
+</section>
+<section class="wrap" aria-label="⟪Synchronized replay|同步回放⟫">
+<div class="theater">
+ <div class="dispatch">
+ <div class="origin">
+ <div class="tabs" aria-label="⟪Choose an order|选一张单⟫" role="group"><button id="no" aria-pressed="true">⟪No card|不要贺卡⟫</button><button id="yes" aria-pressed="false">⟪Card please|需要贺卡⟫</button></div>
+ <button class="paper" id="slip"><span class="faint">⟪Original slip|看原单⟫ ↗</span><strong id="request"></strong></button>
+ </div>
+ <div class="decision"><span>Qwen3.5-0.8B <b class="dot">&middot;</b> ⟪Full page|整页⟫</span><strong id="response"></strong></div>
+ <dl class="readout"><div><dt>⟪Response|回答用时⟫</dt><dd id="duration"></dd></div><div><dt>⟪Belt travel¹|带面前进¹⟫</dt><dd id="distance"></dd></div></dl>
+ </div>
+ <div class="screens">
+ <div class="screen"><div class="screenhead"><span><b>A</b>⟪Original target|沿用原目标⟫</span><small id="phaseA"></small></div>
+ <button id="overlay" title="⟪Play both replays|播放两段回放⟫" aria-label="⟪Play or pause both replays|播放或暂停两段回放⟫">▶</button>
+ <canvas id="left" width="630" height="375" role="img" aria-label="⟪The arm misses the carton using the old target.|按原目标抓取，机械臂抓空。⟫"></canvas>
+ <div class="result"><b>⟪Missed|抓空⟫</b><span id="captionA"></span></div></div>
+ <div class="screen"><div class="screenhead"><span><b>B</b>⟪Account for motion|补上位移⟫</span><small id="phaseB"></small></div>
+ <canvas id="right" width="630" height="375" role="img" aria-label="⟪The arm catches up and places the carton in the tray.|补偿位移后机械臂抓到箱子，放入筐内。⟫"></canvas>
+ <div class="result"><b>⟪Placed|入筐⟫</b><span id="captionB"></span></div></div>
+ </div>
+ <div class="playbar">
+ <button class="go" id="play">▶ ⟪Play|播放⟫</button>
+ <button id="restart" aria-label="⟪Restart|从头播放⟫">↺</button>
+ <label class="scrub"><span class="sr">⟪Milliseconds relative to the pose gate|距测位的毫秒数⟫</span><input type="range" min="-700" max="4320" step="1" value="1700" id="clock"></label>
+ <output for="clock" id="t"></output>
+ <select id="rate" aria-label="⟪Speed|播放速度⟫"><option value="0.25">¼×</option><option value="0.5">½×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+ <select id="view" aria-label="⟪View|视角⟫"><option value="0">⟪Wide|全景⟫</option><option value="1">⟪Top|俯视⟫</option><option value="2">⟪Follow|跟箱⟫</option></select>
+ </div>
+ <p id="replayError" class="warning" hidden></p>
+</div>
+<p class="fine" id="timing"></p>
+<div class="readSide"><p id="cropAnswer"></p><button id="compareSlips" class="textbtn">⟪Compare both inputs|对照两种输入⟫ ↗</button></div>
+</section>
+<section class="wrap spot" id="story">
+<div class="split">
+<div><div class="kicker">01 <i>/</i> ⟪One answer, two consequences|同样的回答，两种后果⟫</div>
+<h2>⟪Which mistakes reach the tray?|哪些错误真的进了筐？⟫</h2>
+<p>⟪Fix the 128 full-page answers from Qwen3.5-0.8B. Run each through 16 starts. Motion compensation delivers 548 more boxes that need cards. It also delivers 258 more that don’t.|固定 Qwen3.5-0.8B 读整张单的 128 次回答，每次搭配 16 种起始条件。补偿位移后，应该加卡的箱子多送到了 548 次，不该加卡的也多送到了 258 次。⟫</p>
+<p class="fine">⟪First timing block · 440 mm/s · 2,048 matched simulations. Every wrong pick request counts as a failure even if the arm misses. Repeated starts share one answer.|第一轮计时 · 440 mm/s · 2,048 组配对仿真。错误抓取指令即使抓空也算失败。各起始条件共享同一条回答。⟫</p>
+</div>
+<div id="heroBars" class="chart"></div>
+</div>
+<div class="pull"><strong>⟪The model with the most correct labels did the fewest jobs right.|整页读对最多的模型，完成的任务最少。⟫</strong>
+<p>⟪90 of 128 correct, ahead of both alternatives at 87. With the old target it got 892 clean outcomes. The other two got 1,060 and 1,092. Simply letting every box pass scores 1,024 here and sends zero to the card station.|它读对 90 张，另外两个都读对 87 张。沿用原目标时，它有 892 次完整成功，另两个分别是 1,060 和 1,092 次。全部放行也有 1,024 次成功，但加卡工位一箱也收不到。⟫</p>
+<a href="#lab">⟪Change the input or speed ↓|换一种输入或带速，看看结果 ↓⟫</a></div>
+</section>
+
+<section class="lab" id="lab"><div class="wrap">
+<div class="kicker">02 <i>/</i> ⟪Change one thing|换一个条件⟫</div>
+<div class="heading"><h2>⟪What would you change first?|先改哪一步？⟫</h2><button id="reset">⟪Reset settings|还原条件⟫ ↺</button></div>
+<div class="board">
+<div class="panel" id="library">
+<div class="row2">
+<label>⟪Model|模型⟫<select id="model"><option value="q350">Qwen3.5-0.8B</option><option value="v490">VisionPsy2-490M</option><option value="v850">VisionPsy2-850M</option></select></label>
+<label>⟪Timing block|计时轮次⟫<select id="block"><option value="1">⟪1 · Primary|1 · 主实验⟫</option><option value="2">⟪2 · Repeat|2 · 重复⟫</option><option value="3">⟪3 · Repeat|3 · 重复⟫</option></select></label>
+</div>
+<fieldset><legend>⟪Input|输入⟫</legend><div class="tabs" id="inputs"><button data-src="full" aria-pressed="true">⟪Full page|整张单⟫</button><button data-src="half" aria-pressed="false">⟪Half size|缩小一半⟫</button><button data-src="crop" aria-pressed="false">⟪Crop|裁备注⟫</button><button data-src="text" aria-pressed="false">⟪Text only|纯文本⟫</button></div></fieldset>
+<p class="note" id="srcDesc"></p>
+<a class="smalllink" href="#logs">⟪Try my own decisions ↓|也可以放入自己的回答 ↓⟫</a>
+</div>
+<div class="panel" id="mine" hidden>
+<div class="flag">⟪Local file|本机记录⟫</div><h3 id="localN"></h3>
+<p>⟪Each record gets the same simulated starts. Check the class balance and use the table as a sensitivity test. Only a real trial can tell you how your line performs.|每条记录搭配相同的仿真起点。先看正负样本比例，再用下表看结果对条件是否敏感。实际产线仍需实测。⟫</p>
+<button id="forget">⟪Clear and return to examples|清除并返回内置数据⟫</button>
+</div>
+<div class="panel">
+<label>⟪Line speed · simulation step|带速 · 仿真步长⟫<select id="variant"><option value="base">440 mm/s · 1 ms</option><option value="fast">660 mm/s · 1 ms</option><option value="fine">440 mm/s · 0.5 ms</option></select></label>
+<label>⟪Box · offset · rotation|箱型 · 偏移 · 转角⟫<select id="pose"><option value="0">⟪All 16 starts|全部 16 种起点⟫</option></select></label>
+<label class="check"><input type="checkbox" id="strict"><span>⟪Accept only uppercase Y or N|仅接收大写 Y 或 N⟫</span></label>
+<p class="note" id="extra"></p>
+</div>
+</div>
+<p id="caseID" class="case" role="status"></p>
+<div class="stats" id="stats"></div>
+<div class="surface">
+<div class="heading"><h3>⟪Same answers, four ways to act|同一批回答，四种执行法⟫</h3><button class="linkbtn" id="totals">⟪Summary CSV ↓|汇总 CSV ↓⟫</button></div>
+<p class="fine">⟪Clean = a timely correct bypass, or a timely decision to pick the right box followed by a settled placement. The last column counts clean gains and losses vs. A on exactly the same cases.|完整成功指按时决定且正确放行，或按时发出正确抓取指令并最终稳稳入筐。末列在相同组合中与 A 对照，分别数新成功和丢失的成功。⟫</p>
+<div id="choices" class="rack"></div>
+<p class="fine" id="refs"></p>
+<details id="detail"><summary>⟪Where did the other boxes go?|其他箱子发生了什么？⟫</summary>
+<div class="scroll" tabindex="0" id="breakdown"></div><p class="fine">⟪Rows above the total are mutually exclusive. A wrong pick command is counted once, regardless of the mechanical outcome. The final row shows the subset that actually reached and settled in the tray.|合计以上各行互斥。发出错误抓取指令就算一次，抓取结果不重复计。末行单列其中真正放稳的部分。⟫</p>
+<button id="longRows">⟪Export each case ↓|导出每个组合的结果 ↓⟫</button><p class="fine" id="rowCount"></p>
+</details>
+</div>
+<div class="surface econ" id="cost">
+<div><div class="kicker">A → B <i>/</i> ⟪Two-term trade-off|只算两笔账⟫</div><h3>⟪What does a wrong placement cost?|一次错送，抵掉几次正确送达？⟫</h3>
+<label class="ratio" for="costRatio">⟪Loss per wrong placement ÷ value per right placement|错送一次的损失 ÷ 正确送达一次的价值⟫</label>
+<div class="scale"><input type="range" id="costRatio" min="0" max="10" step="0.1" value="1"><output id="unit" for="costRatio">1.0×</output></div></div>
+<div><strong class="net" id="net"></strong><p id="formula"></p><p class="fine" id="threshold"></p></div>
+<p class="fine foot">⟪Hypothetical units per selected batch. Excludes misses, omissions, review time, hardware, throughput and all other consequences. The right cost ratio depends on your operation.|单位是一次正确入筐的假设价值，按所选整批计算。未计抓空、漏抓、复核、设备、吞吐和其他代价。真实比值取决于具体业务。⟫</p>
+</div>
+<div id="builtIn">
+<div class="surface"><div class="heading"><h3>⟪Change the model or the input?|换模型，还是换输入？⟫</h3>
+<label class="inline">⟪Compare under|执行法⟫<select id="method"><option value="stale">A · ⟪Old target|沿用原目标⟫</option><option value="track">B · ⟪Compensate|补偿位移⟫</option><option value="early">C · ⟪Read early|提前读单⟫</option><option value="instant">D · ⟪Zero wait|不计等待⟫</option></select></label></div>
+<div class="scroll" tabindex="0" id="versus"></div>
+<div id="cropPair" class="focus"></div>
+<p class="fine">⟪Tap any result to inspect that configuration. Each cell shows clean outcomes over attempts. Full, half and crop share 128 sheets. The 64 texts have no page layout, use a different prompt and can’t be paired one to one here.|点结果可切换条件。每格为完整成功次数与总数。整页、缩图和裁切用相同的 128 张单。64 条纯文本没有版式，提示词也变了，无法在这里一一配对。⟫</p>
+</div>
+<div class="surface" id="budget">
+<div class="kicker">⟪Follow-up · 126 delay settings|追加测试 · 126 档耗时⟫</div>
+<div class="heading"><h3>⟪What if it takes time to find the note?|找到备注要花多久？⟫</h3><button class="linkbtn" id="budgetCsv">⟪Sweep CSV ↓|逐档 CSV ↓⟫</button></div>
+<p class="fine" id="sweepID"></p>
+<label for="delay" class="ratio">⟪Extra time per crop only|只给裁图增加定位耗时⟫</label>
+<div class="scale"><input id="delay" type="range" min="0" max="500" step="4" value="200"><output id="extraMS" for="delay"></output></div>
+<div id="tickChoices" class="actions"><button data-ms="0">0 ms</button><button data-ms="152">152 ms</button><button data-ms="200">200 ms</button><button data-ms="420">420 ms</button></div>
+<div id="impact" class="scroll" tabindex="0"></div>
+<p class="focus" id="stress"></p>
+<div class="qualify" id="intervals"></div>
+<p class="fine">⟪Only this panel changes. Answers and crop pixels stay fixed. Added time is hypothetical. Each interval includes both ends on a 4 ms grid. Gaps matter. A lead in clean outcomes can come entirely from bypasses.|只改变本面板。假设定位只耗时，不改变回答和裁图像素。区间含两端，只看相隔 4 毫秒的测试点，保留中间缺口。总成功数领先可能完全靠放行。⟫</p>
+</div>
+<div class="surface inspector" id="inspect">
+<h3>⟪Read what the model saw|查一条原始回答⟫</h3>
+<div class="browse"><label class="inline">⟪Filter|筛选⟫<select id="filter"><option value="all">⟪All decisions|全部回答⟫</option><option value="wrong">⟪Incorrect or unresolved|答错或无效⟫</option><option value="harm">⟪Wrong placement under B|补偿后错送⟫</option><option value="benefit">⟪B gains a clean outcome|补偿后新增成功⟫</option><option value="failed">⟪Correct Y with a failed pick under A|答对 Y，A 未送到⟫</option><option value="flip">⟪Full vs. crop disagree|整页与裁切分歧⟫</option></select></label>
+<div class="stepper"><button id="prev" aria-label="⟪Previous|上一条⟫">←</button><output id="which"></output><button id="next" aria-label="⟪Next|下一条⟫">→</button></div></div>
+<p class="fine" id="empty" hidden>⟪No match. Change the filter or the settings.|没有符合条件的记录，试试其他筛选或条件。⟫</p>
+<div id="found"><div class="ticket"><div><small id="identifier"></small><h4 id="sentence"></h4><p id="truth"></p></div>
+<div><p id="token"></p><small id="elapsed"></small></div></div>
+<div id="exp"></div>
+<div class="actions"><button id="picture">⟪View input ↗|查看输入 ↗⟫</button><button id="opposite">⟪Find the paired request|切换同组相反指令⟫</button><button id="sheets">⟪Export input records ↓|导出三列数据 ↓⟫</button></div>
+</div>
+</div>
+</div>
+</div></section>
+
+<section class="wrap spot" id="logs">
+<div class="kicker">03 <i>/</i> ⟪Bring your decisions|用自己的记录⟫</div>
+<div class="split">
+<div><h2>⟪Already timing a model?|已经在测自己的模型？⟫</h2>
+<p>⟪Use three anonymous columns. Y means divert. N means pass. Record end-to-end time to the answer in milliseconds. Include failures. The model stays with you.|只需三列匿名数据。Y 送去指定工位，N 放行。填从开始读取到得到答案的总毫秒数，也保留失败行。无需上传数据或模型。⟫</p>
+<pre>expected,answer,elapsed_ms
+Y,Y,248.0415
+N,Y,239.463292
+N,N,56
+Y,?,</pre>
+<p class="fine">⟪UTF-8 CSV · 10,000 rows · 8 MiB. Answers accept Y, N, Yes or No without regard to case. Use ? or blank for an unresolved answer. Only these rows may omit time. Times allow up to 6 fractional digits, 0–86,400,000 ms. Fields are trimmed.|UTF-8 CSV · 最多 10,000 条、8 MiB。回答接受 Y、N、Yes、No，不分大小写。无效回答填 ? 或留空，仅这类记录可省略耗时。取 0 至 86,400,000 毫秒，最多六位小数。会去除字段两端空白。⟫</p>
+</div>
+<div class="upload">
+<h3>⟪Replay locally|在本机复算⟫</h3>
+<p>⟪Uses the same simulated conveyor as above. The expected class, decision and time replace the example model. Each imported row gets equal weight.|沿用上面的仿真传送带。用你记录的目标、回答和耗时替换内置模型。每条记录权重相同。⟫</p>
+<div class="actions"><button class="go" id="choose">⟪Choose CSV|选择 CSV⟫</button><input type="file" id="file" accept=".csv,text/csv" hidden>
+<button id="sample">⟪Example CSV ↓|下载样表 ↓⟫</button><button id="runTemplate">⟪Try example|试算样表⟫</button></div>
+<p role="status" id="uploadState"></p>
+<p class="fine">⟪Data stays in this tab. No analytics or account. Use the clear button above or reload to reset. Never store customer notes in the CSV.|仅在当前标签页处理，无统计或账号。可用上方清除按钮或刷新重置。请勿在表中放入客户备注。⟫</p>
+<a class="inlineLink" href="__DEADLINE__" id="deadline">⟪No robots? Compare two systems against deadlines →|不涉及机器人？试试两套系统的逐条时限对照 →⟫</a>
+</div>
+</div>
+</section>
+<section class="methods"><div class="wrap">
+<div><div class="kicker">04 <i>/</i> ⟪Behind the experiment|复核实验⟫</div>
+<h2>⟪Where this transfers|用到别处前，先看条件⟫</h2>
+<p>⟪If a current, verified routing flag exists upstream, use it. A model has to earn its place where only unstructured input is available. Test the missing step, such as finding a note on an unfamiliar page, before trusting a crop.|上游已有可靠且最新的分流字段时，优先直接读字段。只有拿不到结构化数据时，再验证模型能解决什么。要用裁切，先把从陌生单据中定位备注的耗时和错误也算上。⟫</p></div>
+<details><summary>⟪Which parts are measured?|哪些是实测？⟫</summary>
+<p>⟪4,032 real single-token model calls on one local machine, plus 144 warm-ups excluded from scoring. Greedy decoding in MLX, one at a time with warm weights. Timing includes image load, processing, decoding and synchronization, excluding camera, network and model load. The examples use synthetic slips in English and Chinese, 16 paired requests, two layouts. Repeated timing blocks rotate model order. The 490M loader uses the published layer types.|一台本地设备上实际调用模型 4,032 次，另有 144 次预热不计分。MLX 逐条贪心生成一个词元。权重已载入，计入图片读取、处理、解码和同步，未计相机、网络与载入权重。装箱单为自制样例，16 对要求，中英文各一套，两种版式。三轮轮换模型顺序。490M 加载代码按发布配置指定的层类型适配。⟫</p></details>
+<details><summary>⟪Which parts are simulated?|哪些是仿真？⟫</summary>
+<p>⟪12,096 isolated MuJoCo starts. Four box types, four poses each, two targeting rules, 126 waits and three physics settings. A simulated gate measures position and yaw once. Dispatch rounds waiting up to a 4 ms tick. Invalid answers and waits over 500 ms after the gate go to review. At 500 ms exactly, a valid answer can still act. The zero-wait comparison waives elapsed time. Early reading is 60 mm upstream, using the actual tick difference.|MuJoCo 中共 12,096 次独立起跑。四种箱型，每种四个姿态，两种瞄准方法，126 档等待，三组仿真条件。在测位线获取一次位置和转角。每 4 毫秒下发，等待向上取整。回答无效或越线后等待超过 500 毫秒都转复核，恰好 500 毫秒仍可执行。不计等待时忽略耗时。提前读单在上游 60 毫米处开始，按实际仿真时刻作差。⟫</p>
+<p>⟪B advances the x target by known speed × charged delay, then blends out the correction in transfer. Accurate poses and constant speed are assumed. Browser scenes interpolate recorded states 20 ms apart. Scores use recorded physics outcomes, including failed checks.|B 在跟随段按已知带速乘等待时间修正横向目标，转运中逐渐撤去修正。假设测位准确、速度恒定。浏览器在间隔 20 毫秒的已存状态之间插值。得分取自物理仿真原记录，保留检查未通过的情况。⟫</p></details>
+<details><summary>⟪What could change the result?|什么会让结果变样？⟫</summary>
+<p>⟪The model reads one field. It doesn’t steer the arm. We use a known template, a simulated arm, one object at a time and no reset, queue, wear or consecutive boxes. Translation, wording and layout are related. Measured requests, simulated starts and paired outcomes are different units. This example can test a trade-off, not estimate production throughput or the error rate of a warehouse.|模型只负责读字段，机械臂另有控制器。模板已知，单箱仿真，没有计算复位、排队、磨损与连续来件。翻译、措辞和版式之间也有关联。请求数、仿真次数和组合数是三种口径。样例适合检验取舍，无法据此估计真实仓库的吞吐或错误率。⟫</p></details>
+<div class="actions links"><a href="__METHOD__">⟪Reproduce the study|复现实验⟫ ↗</a><a href="__REPO__requests/">⟪Raw timings|原始计时⟫ ↗</a><a href="__REPO__metrics/">⟪All results|逐项得分⟫ ↗</a><a href="__PARENT__" id="parent">⟪More pick experiments|更多抓取实验⟫ →</a></div>
+</div></section>
+</main>
+<footer class="wrap"><span>⟪The belt won’t wait|传送带不等 AI⟫ · tryu-ai</span><a href="#top">⟪Back to replay|回到回放⟫ ↑</a></footer>
+<dialog id="modal" aria-labelledby="imageTitle"><div class="heading"><h3 id="imageTitle"></h3><button id="dismiss">⟪Close ×|关闭 ×⟫</button></div>
+<div id="photos"></div><p id="imageHelp" class="fine"></p></dialog>
+<script>__JS__</script>
+</body></html>

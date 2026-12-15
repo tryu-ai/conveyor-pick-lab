@@ -1,5 +1,7 @@
 # 抓取之前
 
+[新实验 · 传送带不等 AI](https://tryu-ai.github.io/conveyor-pick-lab/dispatch/zh/)　模型读错了，机械臂却追上了。同步回放两次抓取，或用三列记录在本机复算。还有[不含机器人的两套系统时限对照](https://tryu-ai.github.io/conveyor-pick-lab/dispatch/deadline/zh/)和[原始数据](dispatch/README.zh.md)。
+
 **三条线都能说“过线后 100% 放稳”。如果从入口开始数，有一条少送了 86 箱。** 拖动时间轴，把同一件来料同时放到三套方案里，看看问题发生在哪一步。
 
 [同步回放](https://tryu-ai.github.io/conveyor-pick-lab/zh/) · [两根导轨挑战](https://tryu-ai.github.io/conveyor-pick-lab/gap/zh/) · [用自己的汇总数试算](https://tryu-ai.github.io/conveyor-pick-lab/zh/#cost) · [English](README.md)

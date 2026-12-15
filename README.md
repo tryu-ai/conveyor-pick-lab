@@ -1,5 +1,7 @@
 # Before the Pick
 
+[New experiment · The belt won’t wait](https://tryu-ai.github.io/conveyor-pick-lab/dispatch/) — What if the arm catches up with a wrong decision? Watch two synchronized picks, replay three CSV columns or [compare two systems on deadlines alone](https://tryu-ai.github.io/conveyor-pick-lab/dispatch/deadline/). [Study and data](dispatch/README.md).
+
 **Three setups deliver 100% of what reaches the sensor. One misses 86 of the 224 arrivals.** Scrub the same carton through three simulated workcells. Change the denominator, move the guides, or replace example counts with yours.
 
 [Open the replay](https://tryu-ai.github.io/conveyor-pick-lab/) · [Play the gap challenge](https://tryu-ai.github.io/conveyor-pick-lab/gap/) · [Compare costs](https://tryu-ai.github.io/conveyor-pick-lab/#cost) · [中文](README.zh.md)

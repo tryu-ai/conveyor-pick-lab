@@ -99,6 +99,7 @@ def build(zh, mode):
 </div>"""
     else:
         main += game_start(t)
+    main += f"""<p class="fine"><a href="{href("dispatch")}">{t("传送带不等 AI · 看机械臂怎样追上一次错误判断", "The belt won’t wait · Watch the arm catch up with a wrong call")} →</a></p>"""
     main += f'''<section id="player" class="block js" aria-label="{t("同步回放", "Synchronized replay")}">
 <div class="toolbar">
 <div class="caseinfo"><strong id="caseLabel"> </strong><span id="startLabel"></span></div>
@@ -434,7 +435,7 @@ if __name__ == "__main__":
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(
             "<url><loc>" + SITE + link(m, z)[:-10] + "</loc></url>\n"
-            for m in ("", "gap")
+            for m in ("", "gap", "dispatch", "dispatch/deadline")
             for z in (True, False)
         )
         + "</urlset>\n",

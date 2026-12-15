@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="__LANG__">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<title>__TITLE__</title>
+<meta name="description" content="__DESC__">
+<meta property="og:type" content="website">
+<meta property="og:title" content="__TITLE__">
+<meta property="og:description" content="__DESC__">
+<meta property="og:url" content="__URL__">
+<meta property="og:image" content="__OG__">
+<link rel="canonical" href="__URL__">
+<link rel="alternate" hreflang="en" href="https://tryu-ai.github.io/conveyor-pick-lab/dispatch/deadline/">
+<link rel="alternate" hreflang="zh-Hans" href="https://tryu-ai.github.io/conveyor-pick-lab/dispatch/deadline/zh/">
+<link rel="icon" href="__ICON__">
+<style>__CSS__</style>
+</head>
+<body>
+<header class="top"><nav>
+<div class="logo"><svg aria-hidden="true" width="33" height="33" viewBox="0 0 36 36"><circle cx="18" cy="19" r="14" stroke="currentColor" stroke-width="3" fill="none"/><path d="M14 2h8m-4 9v8l6 3" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="18" cy="19" r="3" fill="#ed6844"/></svg>
+⟪Beat the deadline|及时才算对⟫</div>
+<div class="navlinks"><a class="plain" href="#use">⟪My data|用自己的数据⟫</a><button id="language" class="quiet" type="button">__TOGGLE__</button></div>
+</nav></header>
+<main>
+<section class="title">
+<div>
+<p class="overline" id="tag"></p>
+<h1 id="headline" tabindex="-1">⟪Which model is right in time?|来得及答对的，有几题？⟫</h1>
+<p id="deck"></p>
+</div>
+<div class="picks" role="group" aria-label="__BATCH__">
+<button type="button" data-source="fresh">⟪New batch|新一批⟫</button>
+<button type="button" data-source="first">⟪First batch|第一批⟫</button>
+<button type="button" data-source="tie">⟪Same p95|相同的 p95⟫</button>
+<button id="private" type="button" data-source="local" hidden>⟪My data|本地数据⟫</button>
+</div>
+</section>
+<noscript>⟪JavaScript is needed to compute the comparisons. In one set of 288 synthetic text tasks, 160 answers from the smaller model and 106 from the larger one were correct within 200 ms of generation time.|比较需要 JavaScript。288 道合成文本题中，若给生成过程 200 毫秒，小模型按时答对 160 题，大模型按时答对 106 题。⟫</noscript>
+<section class="board" id="compare">
+<div class="chart">
+  <div class="charthead"><h2>⟪Correct by the deadline|按时答对⟫</h2><p class="legend"><span class="ta"><i></i><b id="nameA">A</b></span><span class="tb"><i></i><b id="nameB">B</b></span></p></div>
+  <div id="plot">
+    <canvas id="lines" aria-hidden="true"></canvas><div class="pointer" id="pointer" hidden><div id="aDot"></div><div id="bDot"></div></div>
+  </div>
+  <div id="sliderWrap">
+     <label for="slide" class="sr">⟪Deadline in milliseconds|时限，单位为毫秒⟫</label>
+     <input type="range" min="0" max="600" step="1" value="200" id="slide">
+  </div>
+  <div class="spread tools"><p class="hint" id="hint"></p><button type="button" class="minor" id="zoom"></button></div>
+  <div class="control">
+    <div class="box"><label for="budget">⟪Time limit|统一时限⟫</label><input type="text" inputmode="decimal" id="budget" value="200" autocomplete="off" size="7"><span>ms</span></div>
+    <div id="steps"></div>
+  </div>
+  <p id="timeError" role="alert" hidden></p>
+</div>
+<div class="result" id="result">
+ <label id="capLabel" hidden><input type="checkbox" id="perRow"> ⟪Apply the limits in my file|按每行自带时限计分⟫</label>
+ <p id="waiting" hidden>⟪Enter a valid deadline to see results.|请输入有效时限后查看结果。⟫</p><div id="outcome"><div aria-live="polite" aria-atomic="true" id="scoreText">
+   <p class="overline" id="scoreLabel"></p>
+   <div class="duet"><strong id="countA">—</strong><span>/</span><strong id="countB">—</strong></div>
+   <h2 id="winner"></h2>
+ </div>
+ <div class="local-table" id="matrix">
+  <div><span>⟪On time and correct|按时答对⟫</span><b id="labA" class="ta">A</b><b id="labB" class="tb">B</b></div>
+  <div><span>⟪Correct but late|答对但超时⟫</span><b id="lateA"></b><b id="lateB"></b></div>
+  <div><span>⟪Incorrect or failed|错误或失败⟫</span><b id="badA"></b><b id="badB"></b></div>
+  <div><span>⟪Total correct|不限时答对⟫</span><b id="rightA"></b><b id="rightB"></b></div>
+  <div><span>⟪p95 (ms)|p95（ms）⟫</span><b id="p95A"></b><b id="p95B"></b></div>
+ </div>
+ <p id="scoreHint" class="hint"></p></div>
+</div>
+</section>
+<section class="detail" id="detail">
+ <div class="panel">
+ <div class="spread"><h2>⟪Switching from A to B|把 A 换成 B⟫</h2><span id="net"></span></div>
+ <div class="flow">
+    <div class="gain"><strong id="gained"></strong><p>⟪Gained · only B|救回 · 仅 B 达标⟫</p></div>
+    <div class="loss"><strong id="lost"></strong><p>⟪Lost · only A|失去 · 仅 A 达标⟫</p></div>
+ </div>
+ <p class="sidecount" id="other"></p>
+ <details><summary>⟪Find the changed records|定位结果不同的行⟫</summary>
+ <p class="hint">⟪First eight differences in input order. The header is record 1. The new example batch uses row numbers in the grouped download. The CSV includes all scored pairs, times and scores. Original IDs stay out of the output.|按输入顺序显示前八处差异，表头为第 1 条。新一批的编号对应分组文件。导出表含计分配对、耗时与得分，不含原始编号。⟫</p>
+ <ul id="changed"></ul>
+ </details>
+ <button type="button" class="quiet" id="results">⟪Save paired results · CSV|导出配对结果 · CSV⟫</button>
+ </div>
+ <div class="panel">
+ <h2>⟪When does the lead change?|时限多少时会换位？⟫</h2>
+ <p id="swap"></p><button type="button" class="minor" id="jump" hidden></button>
+ <details id="intervals">
+   <summary id="runsTitle"></summary>
+   <div class="tablewrap"><table>
+    <thead><tr><th>⟪From (ms)|起点，含（ms）⟫</th><th>⟪Until (ms)|终点，不含（ms）⟫</th><th>⟪Leader|领先⟫</th></tr></thead>
+    <tbody id="breaks"></tbody>
+   </table></div>
+   <div class="page"><button class="minor" id="prev" type="button">⟪Previous|上页⟫</button><span id="pos"></span><button class="minor" id="next" type="button">⟪Next|下页⟫</button></div>
+ </details>
+ <p class="hint">⟪These intervals always use a single deadline. Click a start time to try it. A request exactly on the boundary counts.|这里始终使用统一时限。点区间起点可切换比较，刚好赶上也算成功。⟫</p>
+ </div>
+</section>
+<section class="panel groups" id="groups" hidden>
+ <div class="spread">
+   <h2 id="gTitle"></h2>
+   <button class="quiet" id="groupExample" type="button">⟪Try both batches at 250 ms|比较两批，试试 250 毫秒⟫</button>
+ </div>
+ <p id="gCopy"></p>
+ <div class="tablewrap" tabindex="0">
+ <table>
+   <thead><tr>
+      <th>⟪Task|任务⟫</th>
+      <th id="fitA">⟪Earlier · A|前批 A⟫</th><th id="fitB">⟪Earlier · B|前批 B⟫</th>
+      <th id="chosen">⟪Use|选用⟫</th>
+      <th>⟪Current · A|本批 A⟫</th><th>⟪Current · B|本批 B⟫</th>
+   </tr></thead>
+   <tbody id="gBody"></tbody>
+ </table>
+ </div>
+ <p id="gRoom"></p><p class="hint" id="gHint"></p>
+</section>
+<section class="load" id="use">
+<div>
+ <p class="overline">⟪Local calculation · no upload|本机处理 · 不上传⟫</p>
+ <h2>⟪Test the next batch|换你的数据再试⟫</h2>
+ <p>⟪Score the same requests with A and B. Use short random IDs and the same start and stop events for both timers. Keep prompts and answers out of the files.|让 A、B 分别处理同一批任务。用随机编号，两边从同一个环节起算，到同一环节结束。无需放入提示词或答案。⟫</p>
+ <p>⟪Use 1 for correct, 0 for incorrect or failed, with elapsed milliseconds. If a failure has no time, leave its time blank. It stays in the denominator.|答对填 1，答错或失败填 0，耗时用毫秒。失败且没记录耗时可留空，仍计入总数。⟫</p>
+ <button class="minor light" id="sample" type="button">⟪Get a four-row template|下载四行模板⟫</button>
+ <button class="minor light" id="batchPair" type="button">⟪Get both batches by task|下载按任务分组的两批记录⟫</button>
+ <button class="minor light" id="batchCSV" type="button">⟪Get the first batch alone|只下载第一批⟫</button>
+ <details>
+  <summary>⟪Formats and limits|字段与上限⟫</summary>
+  <p>⟪UTF-8 CSV, up to 100,000 rows and 8 MiB per file. One unique ID per job. IDs are matched after trimming, with case preserved. In two files, both ID sets must match. Headers can be reordered. No extra columns.|每个文件为 UTF-8 CSV，最多 10 万行、8 MiB。每条任务有唯一编号。去掉首尾空格后区分大小写。两份文件的编号集合须相同。表头可换序，只接收列出的字段。⟫</p>
+  <p>⟪Optional group describes a task type known before routing. Use up to 32 generic labels with 1–40 letters, digits, hyphens or underscores each. Labels appear on this screen. Use neutral labels like g1. Add phase only with group. Label the earlier rows fit and the evaluation rows test. Only test rows appear in scores and exported results. Each ID must be unique across both phases. In two files, match all extra fields by ID.|可加 group 列，填写决策前就知道的任务类型。最多 32 组，每组用 1 至 40 个文字、数字、连字符或下划线。标签会在屏幕显示，请用 g1 等通用代号。提供 group 后还可加 phase 列，前批填 fit，本批填 test。此时只有 test 参与主表计分和结果导出。两批间编号也须唯一。两份文件的附加字段均须按编号对齐。⟫</p>
+  <p>⟪Optional limit_ms specifies a deadline per row. Use it in both files or neither. Timings from 0 to 86,400,000 ms, up to six decimals. Include the leading zero in 0.5. Files stay local. Results include times and row numbers. Save them privately.|可加 limit_ms 列给每条任务设置时限。两份文件需同时提供且数值相同，或都不提供。允许 0 至 86,400,000 毫秒，最多六位小数，小于 1 时保留开头的 0。导出结果含耗时和行号，请妥善保管。⟫</p>
+ </details>
+</div>
+<div>
+ <div class="tabs">
+ <button id="one" type="button" aria-pressed="true">⟪One paired CSV|一张配对表⟫</button>
+ <button id="two" type="button" aria-pressed="false">⟪Separate A and B files|分开两张表⟫</button>
+ </div>
+ <div id="singleSource">
+  <code>id,ok_a,ms_a,ok_b,ms_b</code>
+  <label class="file">⟪Choose paired CSV|选择一张 CSV⟫<input type="file" accept=".csv,text/csv" id="paired"></label>
+  <label for="paste">⟪Or paste a paired table with its header|也可以粘贴含表头的配对表⟫</label>
+  <textarea id="paste" rows="5" autocapitalize="none" autocomplete="off" spellcheck="false" placeholder="id,ok_a,ms_a,ok_b,ms_b&#10;t1,1,54,1,267&#10;t2,0,,1,172"></textarea>
+ </div>
+ <div id="doubleSource" hidden>
+  <code>id,ok,ms</code>
+  <label class="file">⟪A · Choose CSV|A · 选择文件⟫<input type="file" accept=".csv,text/csv" id="fileA"></label>
+  <label class="file">⟪B · Choose CSV|B · 选择文件⟫<input type="file" accept=".csv,text/csv" id="fileB"></label>
+ </div>
+ <div class="buttons"><button type="button" id="load">⟪Compare|开始比较⟫</button><button type="button" class="minor light" id="clear">⟪Clear local data|清除本地数据⟫</button></div>
+ <p id="feedback" role="alert" tabindex="-1" hidden></p>
+</div>
+</section>
+<section class="basis" id="method">
+ <h2>⟪How to read this|读数方法⟫</h2>
+ <p>⟪A correct answer counts when its measured time is at most the chosen deadline. Every other request stays in the total. The two step curves show cumulative correct counts. p95 is observation number ceil(0.95 × n) after sorting all times. It is hidden if even one time is unknown.|答对且耗时小于等于时限才计成功，所有任务都留在分母里。两条阶梯线是累计按时答对数。p95 是全部耗时排序后第 95% 位置向上取整的观测值。任一耗时缺失，该侧不显示 p95。⟫</p>
+ <p>⟪The two real timing series use 288 invented text tasks per batch. A is Qwen3-1.7B and B is Qwen3-4B-Instruct-2507, both 4-bit, measured locally. Timing starts after input tokenization and ends after generation and device synchronization. The deadlines are hypothetical. The same-p95 set is a constructed example.|两批示例各含 288 道合成文本题。A 为 Qwen3-1.7B，B 为 Qwen3-4B-Instruct-2507，均为本地四位量化模型。真实计时从输入分词后开始，到生成完毕并完成设备同步为止。时限由使用者假设。相同 p95 这组是人为构造的示例。⟫</p>
+ <p>⟪These tasks use fixed templates. A small rule-based parser written after inspecting the templates solved all 576. Its speed was not measured here. For structured input, try rules first.|这些题的模板固定。看过模板后写的规则程序答对了全部 576 题，这里没有测它的速度。遇到结构稳定的输入，可以先试规则。⟫ <a href="https://github.com/tryu-ai/rollout-weight/blob/f429bef92df0786cec77a490d982f701f3b45f6e/fallback/study/plain.py">⟪Rule code|规则代码⟫ ↗</a></p>
+ <p>⟪The examples were analyzed retrospectively. Machines, model order and input length can move the crossover. Use your own measured deadlines for decisions. For a moving object, try the physical replay.|这是对已有记录的回看。机器、运行顺序和输入长度都会改变换位点。决策时请使用自己的任务与实测时限。如果执行过程也在变化，可看传送带的物理回放。⟫</p>
+ <div class="links">
+ <a id="belt" href="__HOME__">⟪Conveyor replay|传送带回放⟫ ↗</a>
+ <a href="https://github.com/tryu-ai/rollout-weight/tree/f429bef92df0786cec77a490d982f701f3b45f6e/fallback/study">⟪Original experiment|原始实验⟫ ↗</a>
+ <a href="https://github.com/tryu-ai/conveyor-pick-lab/tree/main/dispatch/deadline">⟪Code and CLI|代码和命令行⟫ ↗</a>
+ <a href="index.html" download="beat-the-deadline.html" id="offline">⟪Save offline HTML|下载离线网页⟫ ↓</a>
+ </div>
+</section>
+</main>
+<script>__JS__</script>
+</body></html>
